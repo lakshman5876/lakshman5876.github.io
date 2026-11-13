@@ -10,17 +10,21 @@
     <link rel="shortcut icon" type="image/png" href="favicon.png">
 </head>
 
-<body>
+<body class="site-body">
 
-<section id="top" class="page-header">
-    <img style="width: 80px" src="../assets/ss.png" alt="" />
-    <h2>Signal Strength FAQs</h2>
-    <a href="../index.html" class="btn">Home</a>
-</section>
+<header id="top" class="page-header">
+    <div class="header-container">
+        <img class="app-icon" style="width: 80px" src="../assets/ss.png" alt="" />
+        <h1 class="project-name">Signal Strength FAQs</h1>
+        <nav class="header-nav">
+            <a href="../index.html" class="btn">Home</a>
+        </nav>
+    </div>
+</header>
 
-<section class="main-content">
-
-    <nav>
+<main class="main-content">
+    <div class="container">
+    <nav class="app-card faq-nav">
         <ul>
             <li><a href="#what-can-do">What can the app do?</a></li>
             <li><a href="#purchase-issues">Purchase issues</a></li>
@@ -34,7 +38,10 @@
         </ul>
     </nav>
 
-    <h3 id="what-can-do">What can the App do?<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <section class="faq-list">
+    <article class="app-card">
+    <h3 id="what-can-do" class="app-title">What can the App do?<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <div class="app-details">
     <ul>
         <li>Locate areas with good signal strength and data speed at your home/office using high resolution meters</li>
         <li>Check network speeds - Data[3G,4G or 5G] and Wifi[2.4, 5 or 6GHz]</li>
@@ -55,9 +62,13 @@
         </li>
         <li>Another option is external hardware like cellular signal boosters, wifi mesh, wifi repeaters etc</li>
     </ul>
+    </div>
+    </article>
 
 
-    <h3 id="purchase-issues">Purchase Issues<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <article class="app-card">
+    <h3 id="purchase-issues" class="app-title">Purchase Issues<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <div class="app-details">
     <p>
         The most common issue few users face is when purchase is charged/completed but premium features are not unlocked.
         App depends upon play store app to sync purchases which sometimes gets delayed.
@@ -78,8 +89,12 @@
         <li>Have you got the purchase confirmation email from google? This is the important step to confirm the purchase has been actually charged.</li>
         <li>If the above steps are not giving result send me an email. I will check purchase status using your email id.</li>
     </ul>
+    </div>
+    </article>
 
-    <h3 id="widget-issues">Widget issues - Things to try<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <article class="app-card">
+    <h3 id="widget-issues" class="app-title">Widget issues - Things to try<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <div class="app-details">
     <ul>
         <li>Widgets freezing - Start and exit app</li>
         <li>Widgets freezing - Try restarting device</li>
@@ -92,8 +107,12 @@
         <li>Try adjusting launcher grid. If possible keep it at default grid layout which mostly is 4x4</li>
         <li>Try with a different launcher</li>
     </ul>
+    </div>
+    </article>
 
-    <h3 id="android-permissions">Android permissions<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <article class="app-card">
+    <h3 id="android-permissions" class="app-title">Android permissions<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <div class="app-details">
     <p><b>Location permission.</b> Cellular and wifi scan functions need this permission.
         Without this permission many parts of the app may not work correctly.</p>
     <p><b>Android 10 and 11 Location Permissions.</b> Widgets, statusbar notifications,
@@ -107,23 +126,35 @@
         The app does not need location information however cellular/wifi scan info may possibly
         contain location info from the cell towers and Wifi routers.
         Hence Android requires location permissions/location enabling for using these functions.</p>
+    </div>
+    </article>
 
-    <h3 id="update-rate">Widget update rate<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <article class="app-card">
+    <h3 id="update-rate" class="app-title">Widget update rate<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <div class="app-details">
     <p>Updating widgets too frequently is not recommended.
         Frequent updating doesn't allow device to sleep and this leads to battery drain.
         Also querying the telephony subsystem is resource intensive and may lead to system instability.
         So it is recommended to keep widget update rate at either manual mode or at 15 min interval.</p>
+    </div>
+    </article>
 
-    <h3 id="dual-sim">Dual SIM Errors - Things to try<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <article class="app-card">
+    <h3 id="dual-sim" class="app-title">Dual SIM Errors - Things to try<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <div class="app-details">
     <ul>
         <li>In Android settings app DO NOT keep default SIM for Voice call to "Ask every time". Choose a default SIM.</li>
         <li>Try setting both voice and data to same SIM in Android settings app.</li>
         <li>Some devices do not fully support the Android reporting standard for dual SIM, LTE etc.</li>
         <li>Consider contributing debug report from app menu.</li>
     </ul>
+    </div>
+    </article>
 
     <!-- Wifi Issues -->
-    <h3 id="wifi-issues">WiFi - Low Signal and Speed<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <article class="app-card">
+    <h3 id="wifi-issues" class="app-title">WiFi - Low Signal and Speed<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <div class="app-details">
     <ul>
         <li>
             <h4>Router placement</h4>
@@ -157,10 +188,14 @@
                 Wifi mesh would be the costlier option but it would give you a single unified network with seamless handover between nodes.</p>
         </li>
     </ul>
+    </div>
+    </article>
 
 
     <!-- Cellular Issues -->
-    <h3 id="cellular-issues">Cellular 5G Issues<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <article class="app-card">
+    <h3 id="cellular-issues" class="app-title">Cellular 5G Issues<a href="#top" style="margin-left: 10px; font-size: 0.8em;">[top]</a></h3>
+    <div class="app-details">
     <p>5G is mostly rolling out in an incremental (NSA - Non stand alone) approach utilizing the existing 4G networks.
         In this hybrid approach the devices have dual connectivity to both 4G and 5G networks.
         4G is primary and 5G is secondary network.
@@ -172,11 +207,15 @@
         The device may also be prefering 4G/LTE when Wifi is on.
         These readings may be at variance with device status bar which may have OEM specific readings.
         Please help to improve app by giving feedback on this issue.</p>
+    </div>
+    </article>
 
 
+    <article class="app-card">
     <hr/>
     <h2 id="tech-notes">Tech Notes<a href="#top" style="margin-left: 10px; font-size: 0.6em;">[top]</a>
     </h2>
+    <div class="app-details">
 
     <h3>Signal</h3>
     <ul>
@@ -238,7 +277,11 @@
         </li>
     </ul>
 
-</section>
+    </div>
+    </article>
+    </section>
+    </div>
+</main>
 
 </body>
 
