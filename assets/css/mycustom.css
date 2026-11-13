@@ -1,272 +1,35 @@
-:root {
-    --primary-color: #157878;
-    --bg-color: #f9f9f9;
-    --card-bg: #ffffff;
-    --text-main: #333333;
-    --text-muted: #666666;
-    --white: #ffffff;
-    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    --shadow-hover: 0 8px 16px rgba(0, 0, 0, 0.15);
-    --transition: all 0.3s ease;
+/* Reset some default browser styles */
+/* Style the main content */
+.custom-content {
+    padding: 50px 20px; /* Add padding to the top and bottom of the main content */
+    background-color: #ffffff; /* Background color for the main content */
 }
 
-/* Global Styles */
-body.site-body {
-    background-color: var(--bg-color);
-    color: var(--text-main);
-    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.6;
-    margin: 0;
+.custom-content .container {
+    padding: 20px; /* Add padding inside the main content container */
 }
 
-/* Header & Navigation */
-.page-header {
-    background-color: var(--primary-color);
-    color: var(--white);
-    padding: 3rem 1rem;
-    text-align: center;
-    box-shadow: var(--shadow);
+
+.custom-content h2 {
+    font-size: 36px; /* Font size for main headings */
+    margin-bottom: 20px; /* Add space below the headings */
 }
 
-.header-container {
-    max-width: 1000px;
-    margin: 0 auto;
-}
-
-.project-name {
-    font-size: 3rem;
-    margin: 0;
-    font-weight: 500;
-}
-
-.project-tagline {
-    font-size: 1.2rem;
-    font-weight: 400;
-    opacity: 0.9;
-    margin-bottom: 2rem;
-}
-
-.header-nav {
-    margin-top: 1.5rem;
-}
-
-.header-nav .btn {
-    background: rgba(255, 255, 255, 0.2);
-    color: var(--white);
-    padding: 0.6rem 1.5rem;
-    text-decoration: none;
-    border-radius: 50px;
-    margin: 0 0.5rem;
-    transition: var(--transition);
-    border: 1px solid transparent;
-}
-
-.header-nav .btn:hover {
-    background: var(--white);
-    color: var(--primary-color);
-    border-color: var(--white);
-}
-
-/* Container */
-.container {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 40px 20px;
-}
-
-/* Intro Section */
-.intro {
-    background: var(--card-bg);
-    padding: 40px;
-    border-radius: 15px;
-    box-shadow: var(--shadow);
-    margin-bottom: 40px;
-}
-
-.intro-content {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-    flex-wrap: wrap;
-}
-
-.profile-img {
-    width: 120px;
-    height: 120px;
-    object-fit: cover;
-}
-
-.intro-text {
-    flex: 1;
-    min-width: 300px;
-}
-
-.intro-text p {
-    font-size: 1.1rem;
-    color: var(--text-muted);
-}
-
-.highlight {
-    color: var(--primary-color);
-    font-weight: bold;
-}
-
-.author {
-    margin-top: 10px;
-    font-weight: 600;
-    color: var(--text-main);
-}
-
-/* Divider */
-.divider {
-    border: 0;
-    height: 1px;
-    background: #ddd;
-    margin: 40px 0;
-}
-
-/* Apps Section */
-.section-title {
-    text-align: center;
-    font-size: 2rem;
-    margin-bottom: 40px;
-    position: relative;
-}
-
-.section-title::after {
-    content: '';
-    display: block;
-    width: 50px;
-    height: 4px;
-    background: var(--primary-color);
-    margin: 10px auto;
-}
-
-.app-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
-    margin-bottom: 40px;
-}
-
-.app-card {
-    background: var(--card-bg);
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: var(--shadow);
-    transition: var(--transition);
-    display: flex;
-    flex-direction: column;
-    border: 1px solid #eee;
-}
-
-.app-card:hover {
-    transform: translateY(-5px);
-    box-shadow: var(--shadow-hover);
-    border-color: var(--primary-color);
-}
-
-.faq-list {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
-}
-
-.policy-sections {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
-}
-
-.faq-nav {
-    margin-bottom: 30px;
-}
-
-.faq-nav ul {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 8px 24px;
-    margin: 0;
-    padding-left: 20px;
-}
-
-.app-card-image {
-    display: flex;
-    justify-content: center;
-    margin-bottom: 20px;
-}
-
-.app-icon {
-    width: 80px;
-    height: 80px;
-    border-radius: 18px;
-}
-
-.app-title {
-    margin: 0 0 15px 0;
-}
-
-.app-title a {
-    color: var(--text-main);
-    text-decoration: none;
-    font-size: 1.4rem;
-}
-
-.app-title a:hover {
-    color: var(--primary-color);
-}
-
-.app-details p {
-    font-size: 0.95rem;
-    color: var(--text-muted);
-    margin-bottom: 25px;
-}
-
-.app-links {
-    margin-top: auto;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
+.custom-content p {
+    font-size: 18px; /* Font size for paragraphs */
+    line-height: 1.6; /* Line height for better readability */
+    margin-bottom: 20px; /* Add space below paragraphs */
 }
 
 .custom-button {
-    font-size: 0.85rem;
-    padding: 0.5rem 1rem;
-    border: 1px solid var(--primary-color);
-    color: var(--primary-color);
-    text-decoration: none;
-    border-radius: 6px;
-    transition: var(--transition);
-}
-
-.custom-button:hover {
-    background: var(--primary-color);
-    color: var(--white);
-}
-
-/* Play Store Section */
-.play-store {
-    text-align: center;
-    padding: 40px 0;
-}
-
-.play-badge {
-    max-width: 250px;
-    transition: transform 0.3s ease;
-}
-
-.play-badge:hover {
-    transform: scale(1.05);
-}
-
-/* Responsive Adjustments */
-@media (max-width: 768px) {
-    .project-name {
-        font-size: 2rem;
-    }
-
-    .intro-content {
-        text-align: center;
-        justify-content: center;
-    }
+    font-size: 1em;
+    display: inline-block;
+    padding: 0.3rem;
+    border-color: rgba(136, 136, 136, 0.4);
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 0.3rem;
+    transition: color 0.2s,
+    background-color 0.2s,
+    border-color 0.2s;
 }
