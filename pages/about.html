@@ -1,35 +1,67 @@
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <title>About</title>
+    <title>About &amp; Credits — App Portfolio</title>
+    <meta name="description" content="Developer contact details, support information, and open-source library credits for Lakshman's Android apps.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#157878">
+    <meta name="theme-color" content="#0f172a">
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/mycustom.css">
     <link rel="shortcut icon" type="image/png" href="../favicon.png">
 </head>
 
 <body>
-<section class="page-header">
-    <h2>About/Credits</h2>
-    <a href="../index.html" class="btn">Home</a>
-    <a href="about.html" class="btn">About/Credits</a>
-</section>
-
-<section class="main-content">
-    <h2>Credits</h2>
-    <p>Image loading Libraries <a href="https://coil-kt.github.io/coil/">Coil</a></p>
-    <hr>
-    <div style="display: inline-block; vertical-align: middle;">
-        <img style="display: inline-block; vertical-align: middle; margin-right: 10px; width: 32px; height: 32px" src="../assets/email.png" alt=""/>
-        <a style="display: inline-block; vertical-align: middle;" href="mailto:lakshman5876@gmail.com">Email</a>
+<header class="page-header">
+    <div class="header-inner">
+        <h1 class="project-name">About &amp; Credits</h1>
+        <p class="project-tagline">Support contact and open-source acknowledgments</p>
+        <nav class="header-nav" aria-label="Main navigation">
+            <a href="../index.html" class="btn">Home</a>
+            <a href="about.html" class="btn is-active" aria-current="page">About &amp; Credits</a>
+        </nav>
     </div>
-    <div style="clear: left;"></div>
-    <hr>
+</header>
 
-    <i>Google Play and Android are trademarks of Google Inc.</i>
-</section>
+<main class="main-content main-content--cards">
+    <section class="card">
+        <h2>Contact &amp; Support</h2>
+        <p>Have a question, bug report, or purchase issue? Reach out directly by email.</p>
+        <div class="contact-row">
+            <img src="../assets/email.png" alt="Email icon">
+            <div>
+                <a href="mailto:lakshman5876@gmail.com"><strong>lakshman5876@gmail.com</strong></a>
+            </div>
+        </div>
+        <div class="callout">
+            <strong>Tip for faster help:</strong> Include the <strong>app name</strong>, your <strong>device model &amp; Android version</strong>, and—for purchase inquiries—the <strong>Google Play order ID</strong> (or the Google account email used for the purchase).
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Open-Source Credits</h2>
+        <p>These apps are built using open-source libraries and tools from the Android ecosystem, including:</p>
+        <ul>
+            <li><a href="https://coil-kt.github.io/coil/"><strong>Coil</strong></a> — Image loading library for Android and Jetpack Compose</li>
+            <li><a href="https://square.github.io/okhttp/"><strong>OkHttp</strong></a> — HTTP client for network speed and diagnostics</li>
+            <li><a href="https://jsoup.org/"><strong>Jsoup</strong></a> — HTML parsing library</li>
+            <li><a href="https://developer.android.com/jetpack"><strong>Android Jetpack &amp; Compose</strong></a> and <a href="https://dagger.dev/hilt/"><strong>Hilt</strong></a> — UI, architecture, and dependency injection</li>
+        </ul>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="../index.html">Home</a>
+            <a href="nss_faqs.html">Signal Strength FAQs</a>
+            <a href="pt_faqs.html">Storage Space FAQs</a>
+            <a href="gsw_faqs.html">Compass &amp; GPS FAQs</a>
+        </nav>
+        <p class="footer-legal">Google Play, Android, and the Google Play logo are trademarks of Google LLC.</p>
+    </div>
+</footer>
 </body>
 
 </html>

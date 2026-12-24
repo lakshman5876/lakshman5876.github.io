@@ -1,35 +1,579 @@
-/* Reset some default browser styles */
-/* Style the main content */
-.custom-content {
-    padding: 50px 20px; /* Add padding to the top and bottom of the main content */
-    background-color: #ffffff; /* Background color for the main content */
+/* ==========================================================================
+   Site Components (Portal Cards, FAQ Cards, TOC Pills, Guides & Spec Lists)
+   ========================================================================== */
+
+/* Shared Card Surface */
+.card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem 1.65rem;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 1.25rem;
 }
 
-.custom-content .container {
-    padding: 20px; /* Add padding inside the main content container */
+.card > :first-child {
+    margin-top: 0;
 }
 
-
-.custom-content h2 {
-    font-size: 36px; /* Font size for main headings */
-    margin-bottom: 20px; /* Add space below the headings */
+.card > :last-child {
+    margin-bottom: 0;
 }
 
-.custom-content p {
-    font-size: 18px; /* Font size for paragraphs */
-    line-height: 1.6; /* Line height for better readability */
-    margin-bottom: 20px; /* Add space below paragraphs */
+/* Section Heading outside cards */
+.section-heading {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 1.75rem 0 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.section-heading::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 1.2em;
+    border-radius: 999px;
+    background-color: var(--accent);
+}
+
+/* Intro / Developer Profile Card (index.html) */
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 1.35rem;
+}
+
+.profile-avatar {
+    width: 88px;
+    height: 88px;
+    flex-shrink: 0;
+    border-radius: 20px;
+    object-fit: cover;
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-sm);
+}
+
+.profile-body p {
+    margin: 0 0 0.5rem;
+}
+
+.profile-signoff {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+/* App Showcase Cards (index.html) */
+.app-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+}
+
+.app-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 1.4rem 1.5rem;
+    box-shadow: var(--shadow-md);
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.app-card:hover {
+    border-color: var(--border-strong);
+}
+
+.app-card-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.15rem;
+}
+
+.app-card-icon {
+    width: 72px;
+    height: 72px;
+    flex-shrink: 0;
+    border-radius: 18px;
+    object-fit: contain;
+    box-shadow: var(--shadow-sm);
+}
+
+.app-card-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.app-card-title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    margin-bottom: 0.45rem;
+}
+
+.app-card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.app-card-title:hover {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.18rem 0.62rem;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    color: var(--accent);
+    background-color: var(--bg-accent-soft);
+    border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
+    border-radius: var(--radius-pill);
+}
+
+.app-card-desc {
+    margin: 0 0 0.85rem;
+    color: var(--text-secondary);
+}
+
+.feature-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.feature-chip {
+    display: inline-block;
+    padding: 0.18rem 0.58rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background-color: var(--bg-subtle);
+    border-radius: 6px;
+}
+
+/* Action Buttons (custom-button preserved for compatibility + modern styling) */
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--border-subtle);
 }
 
 .custom-button {
-    font-size: 1em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    padding: 0.45rem 0.95rem;
+    min-height: 38px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.custom-button:hover {
+    color: var(--accent);
+    background-color: var(--bg-accent-soft);
+    border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+    text-decoration: none;
+}
+
+.custom-button--primary {
+    color: #ffffff;
+    background-color: var(--accent);
+    border-color: var(--accent);
+}
+
+.custom-button--primary:hover {
+    color: #ffffff;
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+
+@media (prefers-color-scheme: dark) {
+    .custom-button--primary {
+        color: #042f2e;
+    }
+
+    .custom-button--primary:hover {
+        color: #042f2e;
+    }
+}
+
+/* Play Store Banner Card (index.html) */
+.store-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.store-card-text h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.2rem;
+    color: var(--text-primary);
+}
+
+.store-card-text p {
+    margin: 0;
+}
+
+.play-badge {
     display: inline-block;
-    padding: 0.3rem;
-    border-color: rgba(136, 136, 136, 0.4);
-    border-style: solid;
-    border-width: 1px;
-    border-radius: 0.3rem;
-    transition: color 0.2s,
-    background-color 0.2s,
-    border-color 0.2s;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.play-badge:hover {
+    transform: translateY(-1px);
+    opacity: 0.92;
+}
+
+.play-badge img {
+    display: block;
+    width: 210px;
+    height: auto;
+}
+
+/* ==========================================================================
+   FAQ Pages: Quick-Nav TOC, Section Cards, Callouts, Visual Guides, Tech Specs
+   ========================================================================== */
+.faq-toc {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 1.15rem 1.35rem;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1.35rem;
+}
+
+.faq-toc-title {
+    margin: 0 0 0.7rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+}
+
+.faq-toc ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+}
+
+.faq-toc li {
+    margin: 0;
+}
+
+.faq-toc a {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.8rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-pill);
+    text-decoration: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.faq-toc a:hover {
+    color: var(--accent);
+    background-color: var(--bg-accent-soft);
+    border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+    text-decoration: none;
+}
+
+/* FAQ Section Card */
+.faq-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 1.45rem 1.65rem;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 1.15rem;
+}
+
+.faq-card-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.faq-card-header h2,
+.faq-card-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--accent);
+}
+
+.back-to-top {
+    flex-shrink: 0;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    padding: 0.2rem 0.55rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--bg-subtle);
+    text-decoration: none;
+}
+
+.back-to-top:hover {
+    color: var(--accent);
+    background-color: var(--bg-accent-soft);
+    text-decoration: none;
+}
+
+/* Callout Boxes */
+.callout {
+    padding: 0.85rem 1rem;
+    margin: 0.85rem 0 1rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--info-border);
+    background-color: var(--info-bg);
+    color: var(--info-text);
+    font-size: 0.94rem;
+}
+
+.callout b,
+.callout strong {
+    color: inherit;
+}
+
+.callout--warn {
+    border-color: var(--warn-border);
+    background-color: var(--warn-bg);
+    color: var(--warn-text);
+}
+
+/* Visual Troubleshooting Guides (Wi-Fi images in nss_faqs.html) */
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 0.75rem;
+}
+
+.guide-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 1rem;
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+}
+
+.guide-item h4 {
+    margin: 0;
+    font-size: 1rem;
+    color: var(--text-primary);
+}
+
+.guide-item img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+    border-radius: var(--radius-sm);
+    background-color: #ffffff;
+    padding: 0.4rem;
+    border: 1px solid var(--border-subtle);
+}
+
+.guide-item p {
+    margin: 0;
+    font-size: 0.92rem;
+}
+
+/* Technical Reference Grid (dBm ranges, Networks, Glossary) */
+.spec-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 0.6rem;
+    margin: 0.75rem 0 1rem;
+}
+
+.spec-chip {
+    padding: 0.65rem 0.85rem;
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+}
+
+.spec-chip-label {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+}
+
+.spec-chip-value {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-top: 0.15rem;
+}
+
+/* Contact & About Page Components */
+.contact-row {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.9rem 1rem;
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    margin: 0.75rem 0;
+}
+
+.contact-row img {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+}
+
+/* 404 Page Card */
+.error-card {
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    max-width: 34rem;
+    margin: 1rem auto;
+}
+
+.error-code {
+    margin: 0 0 0.4rem;
+    font-size: 4.25rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: var(--accent);
+}
+
+/* Compatibility styling for legacy mm-privacy-policy/index.html */
+.policy-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.25rem;
+}
+
+.policy-sections .app-card {
+    box-shadow: none;
+    background-color: var(--bg-subtle);
+    padding: 1.15rem 1.25rem;
+}
+
+.policy-sections .app-title {
+    margin: 0 0 0.5rem;
+    font-size: 1.08rem;
+    color: var(--accent);
+}
+
+/* ==========================================================================
+   Mobile Adjustments
+   ========================================================================== */
+@media screen and (max-width: 640px) {
+    .card,
+    .app-card,
+    .faq-card {
+        padding: 1.15rem 1.1rem;
+        border-radius: var(--radius-md);
+    }
+
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.9rem;
+    }
+
+    .profile-avatar {
+        width: 76px;
+        height: 76px;
+    }
+
+    .app-card-top {
+        gap: 0.85rem;
+    }
+
+    .app-card-icon {
+        width: 56px;
+        height: 56px;
+        border-radius: 14px;
+    }
+
+    .app-card-title {
+        font-size: 1.12rem;
+    }
+
+    .button-row {
+        gap: 0.45rem;
+    }
+
+    .custom-button {
+        flex: 1 1 auto;
+        font-size: 0.86rem;
+        padding: 0.45rem 0.75rem;
+    }
+
+    .store-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .guide-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .faq-toc {
+        padding: 1rem;
+    }
+
+    .faq-toc a {
+        font-size: 0.84rem;
+        padding: 0.32rem 0.7rem;
+    }
+}
+
+@media screen and (max-width: 440px) {
+    .app-card-top {
+        flex-direction: column;
+        gap: 0.7rem;
+    }
+
+    .app-card-icon {
+        width: 52px;
+        height: 52px;
+    }
 }

@@ -1,77 +1,138 @@
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <title>App Portfolio</title>
+    <title>Lakshman's Android Apps — App Portfolio</title>
+    <meta name="description" content="Official portal, FAQs, and privacy policies for Signal Strength, Storage Space, and Compass and GPS Tools on Google Play.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#157878">
+    <meta name="theme-color" content="#0f172a">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/mycustom.css">
     <link rel="shortcut icon" type="image/png" href="favicon.png">
 </head>
 
 <body>
-<section class="page-header">
-    <h1 class="project-name">App Portfolio</h1>
-    <h2 class="project-tagline">Developing in Android</h2>
-    <a href="index.html" class="btn">Home</a>
-    <a href="pages/about.html" class="btn">About/Credits</a>
-</section>
-
-<section class="main-content">
-    <div>
-        <img style="float: left; width: 106px;height: 106px;margin-right: 10px;" src="assets/thinksparks_profile.png" alt=""/>
-        <p style="margin-bottom: 0px;">Welcome to my <b>Android Apps site</b>. This site is just a simple portal to my apps on the Google play store.
-            Apps provide stats for Signal strength, Speed, Networks, Storage space, Compass and GPS Accuracy with an intuitive
-            UX.</p>
+<header class="page-header">
+    <div class="header-inner">
+        <h1 class="project-name">App Portfolio</h1>
+        <p class="project-tagline">Practical Android Utilities for Signal, Storage &amp; GPS</p>
+        <nav class="header-nav" aria-label="Main navigation">
+            <a href="index.html" class="btn is-active" aria-current="page">Home</a>
+            <a href="pages/about.html" class="btn">About &amp; Credits</a>
+        </nav>
     </div>
-    <div style="clear: left;"></div>
-    <p style="color: #888888; font-size:90%; margin-top: 5px; text-align: right;">Lakshman</p>
-    <hr>
+</header>
 
-    <h2>Apps</h2>
+<main class="main-content main-content--cards">
+    <section class="card profile-card" aria-label="Introduction">
+        <img class="profile-avatar" src="assets/thinksparks_profile.png" alt="Developer logo">
+        <div class="profile-body">
+            <p>Welcome to my <strong>Android Apps</strong> portal. Here you will find links, FAQs, and privacy policies for my apps on the Google Play Store—designed to give you clear stats for <strong>Signal Strength</strong>, <strong>Storage Space</strong>, and <strong>Compass &amp; GPS</strong> with a clean, intuitive interface.</p>
+            <p class="profile-signoff">— Lakshman</p>
+        </div>
+    </section>
 
-    <div style="margin-top: 0px;">
-        <img style="float: left; margin-right: 10px; width: 80px" src="assets/ss.png" alt="">
-        <a style="font-size: 1.3em;" href="http://play.google.com/store/apps/details?id=com.cls.networkwidget">Signal Strength</a>
-        <p style="margin-top: 0px;">If you are living or working in a low signal area this app will be invaluable.
-            You will quickly be able to make out which corners of your home or office have the best signal strength and much much more</p>
+    <h2 class="section-heading">Apps</h2>
+
+    <div class="app-list">
+        <article class="app-card">
+            <div class="app-card-top">
+                <img class="app-card-icon" src="assets/ss.png" alt="Signal Strength app icon">
+                <div class="app-card-body">
+                    <div class="app-card-title-row">
+                        <a class="app-card-title" href="https://play.google.com/store/apps/details?id=com.cls.networkwidget">Signal Strength</a>
+                        <span class="badge">Network &amp; Wi-Fi</span>
+                    </div>
+                    <p class="app-card-desc">If you live or work in a low-signal area, this app helps you quickly locate the spots in your home or office with the best cellular and Wi-Fi reception, test network speed and latency, inspect Wi-Fi channels, and run offline or optional AI diagnostics.</p>
+                    <div class="feature-chips">
+                        <span class="feature-chip">5G &amp; 4G LTE</span>
+                        <span class="feature-chip">Wi-Fi 2.4 / 5 / 6 GHz</span>
+                        <span class="feature-chip">Speed &amp; Latency</span>
+                        <span class="feature-chip">Charts &amp; Widgets</span>
+                        <span class="feature-chip">AI / Offline Analyzer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="button-row">
+                <a class="custom-button custom-button--primary" href="https://play.google.com/store/apps/details?id=com.cls.networkwidget">Google Play</a>
+                <a class="custom-button" href="pages/nss_faqs.html">FAQs</a>
+                <a class="custom-button" href="pages/ss-privacy-policy.html">Privacy Policy</a>
+            </div>
+        </article>
+
+        <article class="app-card">
+            <div class="app-card-top">
+                <img class="app-card-icon" src="assets/pt.png" alt="Storage Space app icon">
+                <div class="app-card-body">
+                    <div class="app-card-title-row">
+                        <a class="app-card-title" href="https://play.google.com/store/apps/details?id=com.cls.partition">Storage Space</a>
+                        <span class="badge">Storage &amp; Files</span>
+                    </div>
+                    <p class="app-card-desc">Check out your device storage and clear space safely. See how much of the storage you paid for is actually available, locate large files and folders, inspect true app sizes, and benchmark storage read/write speeds.</p>
+                    <div class="feature-chips">
+                        <span class="feature-chip">File Analyzer</span>
+                        <span class="feature-chip">File Manager + TreeSize</span>
+                        <span class="feature-chip">App Analyzer</span>
+                        <span class="feature-chip">Speed Benchmark</span>
+                        <span class="feature-chip">Widgets</span>
+                    </div>
+                </div>
+            </div>
+            <div class="button-row">
+                <a class="custom-button custom-button--primary" href="https://play.google.com/store/apps/details?id=com.cls.partition">Google Play</a>
+                <a class="custom-button" href="pages/pt_faqs.html">FAQs</a>
+                <a class="custom-button" href="pages/pt-privacy-policy.html">Privacy Policy</a>
+            </div>
+        </article>
+
+        <article class="app-card">
+            <div class="app-card-top">
+                <img class="app-card-icon" src="assets/gs.png" alt="Compass and GPS Tools app icon">
+                <div class="app-card-body">
+                    <div class="app-card-title-row">
+                        <a class="app-card-title" href="https://play.google.com/store/apps/details?id=com.cls.gpswidget">Compass and GPS Tools</a>
+                        <span class="badge">Navigation &amp; GNSS</span>
+                    </div>
+                    <p class="app-card-desc">Essential navigation data including magnetic heading, course, speed, altitude, accuracy, latitude, and longitude. Monitor live GNSS satellite status, sky azimuth, and signal bars so you know when an accurate position fix is ready.</p>
+                    <div class="feature-chips">
+                        <span class="feature-chip">Magnetic Compass</span>
+                        <span class="feature-chip">GNSS Satellites</span>
+                        <span class="feature-chip">Azimuth Sky Plot</span>
+                        <span class="feature-chip">Signal Bars</span>
+                        <span class="feature-chip">Metric &amp; Nautical</span>
+                    </div>
+                </div>
+            </div>
+            <div class="button-row">
+                <a class="custom-button custom-button--primary" href="https://play.google.com/store/apps/details?id=com.cls.gpswidget">Google Play</a>
+                <a class="custom-button" href="pages/gsw_faqs.html">FAQs</a>
+                <a class="custom-button" href="pages/gps-privacy-policy.html">Privacy Policy</a>
+            </div>
+        </article>
     </div>
-    <div style="clear: left;"></div>
-    <a class="custom-button" style="margin-left:1em;" href="pages/ss-privacy-policy.html">Privacy policy</a>
-    <a class="custom-button" style="margin-left:1em;" href="pages/nss_faqs.html">FAQs</a>
 
-    <div style="margin-top: 30px;">
-        <img style="float: left; margin-right: 10px; width: 80px" src="assets/pt.png" alt=""/>
-        <a style="font-size: 1.3em;" href="http://play.google.com/store/apps/details?id=com.cls.partition">Storage Space</a>
-        <p style="margin-top: 0px;">Checkout your memory storage and clear some space. Find out which apps and files are taking up storage space.
-            How much of the memory storage space you paid for is actually available to you?</p>
+    <section class="card store-card" aria-label="Google Play Developer Page">
+        <div class="store-card-text">
+            <h2>Available on Google Play</h2>
+            <p>All apps are distributed exclusively through the official Google Play Store.</p>
+        </div>
+        <a class="play-badge" href="https://play.google.com/store/apps/developer?id=Lakshman">
+            <img src="assets/google-play-badge.png" alt="Get it on Google Play">
+        </a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="pages/about.html">About &amp; Credits</a>
+            <a href="mailto:lakshman5876@gmail.com">Support Email</a>
+        </nav>
+        <p class="footer-legal">Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </div>
-    <div style="clear: left;"></div>
-    <a class="custom-button" style="margin-left:1em;" href="pages/pt-privacy-policy.html">Privacy policy</a>
-    <a class="custom-button" style="margin-left:1em;" href="pages/pt_faqs.html">FAQs</a>
-
-    <div style="margin-top: 30px;">
-        <img style="float: left; margin-right: 10px;width: 80px" src="assets/gs.png" alt=""/>
-        <a style="font-size: 1.3em;" href="http://play.google.com/store/apps/details?id=com.cls.gpswidget">Compass and GPS Tools</a>
-        <p style="margin-top: 0px;">Basic Navigation data like Magnetic heading, Course, Speed, Altitude, Latitude and Longitude.
-            Also monitor GPS satellite status so that you can predict how long its likely to take for the first accurate position fix</p>
-    </div>
-    <div style="clear: left;"></div>
-    <a class="custom-button" style="margin-left:1em;" href="pages/gps-privacy-policy.html">Privacy policy</a>
-    <a class="custom-button" style="margin-left:1em;" href="pages/gsw_faqs.html">FAQs</a>
-    <div style="height: 20px;"></div>
-
-    <hr>
-
-    <h2>Play store link</h2>
-    <p>All my Apps are available only on Google Play Store</p>
-
-    <a href="http://play.google.com/store/apps/developer?id=Lakshman">
-        <img src="/assets/google-play-badge.png" alt="Play store" style="width:250px;border:0;"/>
-    </a>
-
-</section>
+</footer>
 </body>
 
 </html>

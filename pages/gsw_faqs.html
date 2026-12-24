@@ -1,53 +1,131 @@
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <title>FAQs</title>
+    <title>Compass and GPS Tools — FAQs</title>
+    <meta name="description" content="Frequently asked questions, compass calibration, GPS fix tips, purchase troubleshooting, and satellite technical notes for Compass and GPS Tools on Android.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#157878">
+    <meta name="theme-color" content="#0f172a">
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/mycustom.css">
     <link rel="shortcut icon" type="image/png" href="../favicon.png">
 </head>
 
 <body>
-    <section class="page-header">
-        <img style="width: 80px" src="../assets/gs.png" alt="" />
-        <h2>Compass and GPS Tools FAQs</h2>
-        <a href="../index.html" class="btn">Home</a>
+
+<header id="top" class="page-header">
+    <div class="header-inner">
+        <img src="../assets/gs.png" alt="Compass and GPS Tools app icon">
+        <h1 class="project-name">Compass and GPS Tools FAQs</h1>
+        <p class="project-tagline">Compass calibration, GPS fixes, purchase help &amp; satellite notes</p>
+        <nav class="header-nav" aria-label="Main navigation">
+            <a href="../index.html" class="btn">Home</a>
+            <a href="gps-privacy-policy.html" class="btn">Privacy Policy</a>
+            <a href="about.html" class="btn">About &amp; Credits</a>
+        </nav>
+    </div>
+</header>
+
+<main class="main-content main-content--cards">
+
+    <nav class="faq-toc" aria-label="FAQ sections">
+        <p class="faq-toc-title">On this page</p>
+        <ul>
+            <li><a href="#what-it-does">Features overview</a></li>
+            <li><a href="#compass-calibration">Compass calibration</a></li>
+            <li><a href="#gps-fix">GPS fix &amp; accuracy</a></li>
+            <li><a href="#purchase-issues">Purchase issues</a></li>
+            <li><a href="#tech-notes">Tech notes</a></li>
+        </ul>
+    </nav>
+
+    <section class="faq-card" id="what-it-does">
+        <div class="faq-card-header">
+            <h3>What can the app show?</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <ul>
+            <li><strong>Compass &amp; Navigation:</strong> Live magnetic heading, optional target heading indicator, course over ground, speed, altitude, accuracy, latitude, and longitude.</li>
+            <li><strong>GNSS Satellite Monitor:</strong> Real-time sky azimuth plot and satellite signal-strength bar chart so you can see how many satellites are tracked and used in the fix.</li>
+            <li><strong>Flexible Units:</strong> Switch between Metric, Imperial, and Nautical (Knots) units from the navigation drawer.</li>
+        </ul>
     </section>
 
-    <section class="main-content">
-        <h3>Purchase Issues</h3>
-        <p>
-            The most common issue few users face is when purchase is charged/completed but premium features are not unlocked.
-            This is mainly because app depends upon play store app to refresh purchases which sometimes gets delayed.</p>
-            <b>Try these steps</b>
+    <section class="faq-card" id="compass-calibration">
+        <div class="faq-card-header">
+            <h3>Compass Calibration &amp; Accuracy</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
         <ul>
-            <li>If you can try and wait 24 to 48 hours for play store purchases refresh</li>
-            <li>Click recents button and close all apps. Then open play store app once.</li>
-            <li>Force stop play store app. Then open play store app once.</li>
-            <li>Force refresh play store app. From Android Settings -> Apps -> Play store -> Clear cache. Then open play store app once.</li>
-            <li>Use the same google account from which purchases have been made.</li>
-            <li>Try reinstalling app. Then open play store app once.</li>
-            <li>Try restarting device. Then open play store app once.</li>
-            <li>Check network connection is available.</li>
-            <li>Try on another device</li>
-            <li>Have you got the purchase confirmation email from google? This is the important step to confirm the purchase has been actually charged.</li>
-            <li>If the above steps are not giving result send me an email. I will check purchase status using your email id.</li>
+            <li><strong>Figure-of-8 calibration:</strong> If the app warns that the compass needs calibration (or heading drifts), hold your phone flat and smoothly wave it in a figure-of-8 motion several times while tilting it along all axes.</li>
+            <li><strong>Magnetic interference:</strong> Magnetic phone cases, car mounts, metal desks, laptops, and speakers distort the magnetometer sensor. Move away from strong magnets or metal objects for accurate readings.</li>
+            <li><strong>Heading vs. Course:</strong> <em>Heading</em> comes from your phone's magnetic compass (the direction the device is pointing), whereas <em>Course</em> comes from GPS movement (the direction you are actually traveling).</li>
         </ul>
-        <hr />
-
-        <h3>Tech Notes:-</h3>
-        <h4>What is almanac and ephemeris?</h4>
-        <ul>
-            <li>Almanac is longterm and imprecise satellite data which is typically invalidated every few months.</li>
-            <li>Ephemeris is shortterm and precise satellite data which is typically invalidated by the GPS engine in a couple of hours. The GPS engine requires at least 4 satellites to get a fix. With precise ephemeris data the accuracy and time to fix improves.</li>
-            <li>More satellites with valid ephemeris the better the accuracy</li>
-
-        </ul>
-
     </section>
+
+    <section class="faq-card" id="gps-fix">
+        <div class="faq-card-header">
+            <h3>Slow or Missing GPS Fix</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <ul>
+            <li><strong>Move outdoors:</strong> Satellite signals are very weak and are easily blocked by roofs, concrete walls, and dense foliage. For the first fix, stand outdoors with a clear view of the sky.</li>
+            <li><strong>Check permissions &amp; toggle:</strong> Ensure <strong>Precise Location</strong> permission is granted and the system <strong>Location</strong> toggle is turned on in Android Quick Settings. If a red warning indicator appears on the main screen, tap it to inspect and resolve detected issues.</li>
+            <li><strong>Cold start vs. warm start:</strong> If GPS has been off for a long time (or you traveled far), acquiring a first fix can take 30–90 seconds while fresh satellite ephemeris data is downloaded.</li>
+        </ul>
+    </section>
+
+    <section class="faq-card" id="purchase-issues">
+        <div class="faq-card-header">
+            <h3>Purchase Issues</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <p>The most common issue occurs when a purchase is charged/completed, but premium features are not immediately unlocked. The app relies on the Google Play Store app to sync purchases, which can sometimes be delayed.</p>
+        <div class="callout">
+            <strong>You don't have to purchase again</strong> if this happens.
+        </div>
+        <p><strong>Try these steps:</strong></p>
+        <ul>
+            <li>Wait 24 to 48 hours if Google Play purchase sync is delayed.</li>
+            <li>Open Recents, close all apps, and open the Google Play Store app once.</li>
+            <li>Force stop the Google Play Store app, then open it once.</li>
+            <li>Clear the Play Store cache: <strong>Android Settings &rarr; Apps &rarr; Google Play Store &rarr; Storage &rarr; Clear cache</strong>, then open the Play Store once.</li>
+            <li>Verify you are signed into the same Google account used for the purchase.</li>
+            <li>Try restarting your device or reinstalling the app, then open Google Play Store once.</li>
+            <li>Confirm you have an active internet connection and (if available) test on another device.</li>
+            <li>Check that you received the purchase confirmation email from Google confirming the charge went through.</li>
+            <li>If none of the above works, <a href="mailto:lakshman5876@gmail.com">send me an email</a> with your purchase email or Google Play order ID and I will check your purchase status.</li>
+        </ul>
+    </section>
+
+    <section class="faq-card" id="tech-notes">
+        <div class="faq-card-header">
+            <h2>Tech Notes</h2>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <h3>What are Almanac and Ephemeris?</h3>
+        <ul>
+            <li><strong>Almanac:</strong> Long-term, approximate orbital data for the entire satellite constellation. It typically stays valid for several months and helps the receiver know which satellites should be overhead.</li>
+            <li><strong>Ephemeris:</strong> Short-term, high-precision orbital and clock data for each satellite, typically valid for a couple of hours. The GNSS receiver needs at least 4 satellites with valid ephemeris to compute a 3D position fix.</li>
+            <li><strong>Better fixes:</strong> The more satellites visible with strong signal-to-noise ratio (C/N0) and valid ephemeris—well spread across the sky azimuth chart—the faster the fix and the better the positional accuracy.</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="../index.html">Home</a>
+            <a href="gps-privacy-policy.html">Privacy Policy</a>
+            <a href="about.html">About &amp; Credits</a>
+            <a href="mailto:lakshman5876@gmail.com">Support Email</a>
+        </nav>
+        <p class="footer-legal">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    </div>
+</footer>
+
 </body>
 
 </html>

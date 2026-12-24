@@ -1,81 +1,141 @@
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <title>FAQs</title>
+    <title>Storage Space — FAQs</title>
+    <meta name="description" content="Frequently asked questions, cleanup tips, permissions, storage speed testing, purchase troubleshooting, and widget help for Storage Space on Android.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#157878">
+    <meta name="theme-color" content="#0f172a">
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/mycustom.css">
     <link rel="shortcut icon" type="image/png" href="../favicon.png">
 </head>
 
 <body>
-<section class="page-header">
-    <img style="width: 80px" src="../assets/pt.png" alt="" />
-    <h2>Storage Space FAQs</h2>
-    <a href="../index.html" class="btn">Home</a>
-</section>
 
-<section class="main-content">
-    <h3>What does this App do exactly?</h3>
-    <p>This App helps you to find and delete unecessary files and apps which are taking up space.
-        It attempts to put control in the hands of the user by helping to identify apps and files taking up space.
-        It does not automatically delete apps or files</p>
+<header id="top" class="page-header">
+    <div class="header-inner">
+        <img src="../assets/pt.png" alt="Storage Space app icon">
+        <h1 class="project-name">Storage Space FAQs</h1>
+        <p class="project-tagline">Storage tips, permissions, speed tests &amp; troubleshooting</p>
+        <nav class="header-nav" aria-label="Main navigation">
+            <a href="../index.html" class="btn">Home</a>
+            <a href="pt-privacy-policy.html" class="btn">Privacy Policy</a>
+            <a href="about.html" class="btn">About &amp; Credits</a>
+        </nav>
+    </div>
+</header>
 
-    <h3>Some Tips</h3>
-    <ul>
-        <li><b>File analyzer</b> - quickly locate that big video file or zip file</li>
-        <li><b>File manager + treesize</b> - quickly check which folder has become very big</li>
-        <li><b>App analyzer</b> - Visualize how much space an app is actually occupying.
-            Then you can decide if you want to clear its storage or totally uninstall it.
-            System apps can not be uninstalled.
-            But many of them can be disabled which prevents them from taking user space
-        </li>
-        <li><b>Junk files</b> - Generally look for unnecessary files to delete in Download, DCIM, Movies, Music or Pictures folders.
-            Avoid deleting files from Android folder.
-            It contains app related files which are automatically removed if app is uninstalled
-        </li>
-        <li><b>Cache</b> - A quick way to clear some space is by clearing app cache using the Clean cache option.
-            But this is a temporary fix since the cache is restored quickly.
-            A more lasting way is to uninstall apps or delete some files
-        </li>
-    </ul>
+<main class="main-content main-content--cards">
 
-    <h3>Purchase Issues</h3>
-    <p>The most common issue few users face is when purchase is charged/completed but premium features are not unlocked.
-        This is mainly because app depends upon play store app to refresh purchases which sometimes
-        gets delayed.</p>
-    <p><b>Try these steps</b></p>
-    <ul>
-        <li>If you can try and wait 24 to 48 hours for play store purchases refresh</li>
-        <li>Click recents button and close all apps. Then open play store app once.</li>
-        <li>Force stop play store app. Then open play store app once.</li>
-        <li>Force refresh play store app. From Android Settings -> Apps -> Play store -> Clear cache. Then open play store app once.</li>
-        <li>Use the same google account from which purchases have been made.</li>
-        <li>Try reinstalling app. Then open play store app once.</li>
-        <li>Try restarting device. Then open play store app once.</li>
-        <li>Check network connection is available.</li>
-        <li>Try on another device</li>
-        <li>Have you got the purchase confirmation email from google? This is the important step to confirm the purchase has been actually charged.</li>
-        <li>If the above steps are not giving result send me an email. I will check purchase status using your email id.</li>
-    </ul>
+    <nav class="faq-toc" aria-label="FAQ sections">
+        <p class="faq-toc-title">On this page</p>
+        <ul>
+            <li><a href="#what-it-does">What does this app do?</a></li>
+            <li><a href="#tips">Storage tips</a></li>
+            <li><a href="#speed-test">Storage speed test</a></li>
+            <li><a href="#permissions">Android permissions</a></li>
+            <li><a href="#purchase-issues">Purchase issues</a></li>
+            <li><a href="#widget-issues">Widget issues</a></li>
+        </ul>
+    </nav>
 
-    <h3>General Widget issues</h3>
-    <ul>
-        <li>Widgets freezing - Start and exit app</li>
-        <li>Widgets freezing - Try restarting device</li>
-        <li>Widget update notifications - Disable by double clicking widget or long pressing App icon -> Notifications -> Disable</li>
-        <li>If app has been moved to sdcard please move it back to internal storage. Widgets will not work when app is installed in sdcard.</li>
-        <li>Try reinstalling app</li>
-        <li>There may be some utilities like battery savers, memory optimizers, task killers etc which may be interfering with the app.
-            Try after temporarily disabling them.
-        </li>
-        <li>Try adjusting launcher grid. If possible keep it at default grid layout which mostly is 4x4</li>
-        <li>Try with a different launcher</li>
-    </ul>
+    <section class="faq-card" id="what-it-does">
+        <div class="faq-card-header">
+            <h3>What does this app do?</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <p>Storage Space helps you visualize how your internal storage and SD cards are being used, and puts you in full control of finding and removing unnecessary files or apps. <strong>It never deletes your files or apps automatically.</strong></p>
+    </section>
 
-</section>
+    <section class="faq-card" id="tips">
+        <div class="faq-card-header">
+            <h3>Storage Cleanup Tips</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <ul>
+            <li><strong>File Analyzer:</strong> Quickly locate large videos, archives (ZIP), audio files, documents, or custom file extensions across your storage.</li>
+            <li><strong>File Manager + TreeSize:</strong> Calculate real folder sizes at a glance to spot which folders have grown unexpectedly large, and transfer files to/from Cloud or USB storage.</li>
+            <li><strong>App Analyzer:</strong> See how much total space (APK, data, and cache) each app actually occupies so you can decide whether to clear its data or uninstall it. System apps cannot be uninstalled, though many can be disabled to reclaim user space.</li>
+            <li><strong>Junk files:</strong> Look first in <code>Download</code>, <code>DCIM</code>, <code>Movies</code>, <code>Music</code>, and <code>Pictures</code>. Avoid deleting files inside the <code>Android</code> folder—it holds app data that Android cleans up automatically when an app is uninstalled.</li>
+            <li><strong>Clean Cache (Android 11+):</strong> Clearing app caches via the <strong>Clean Cache</strong> option quickly frees temporary space, though apps will rebuild their cache over time. For lasting space savings, remove large unused files or uninstall unused apps.</li>
+        </ul>
+    </section>
+
+    <section class="faq-card" id="speed-test">
+        <div class="faq-card-header">
+            <h3>Storage Speed Benchmark</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <p>The <strong>Storage Speed</strong> tool measures unbuffered sequential write and read speeds on your internal storage or SD card. Because it bypasses OS memory caching, it gives a realistic estimate of how fast large files will copy or transfer.</p>
+        <p>Temporary benchmark files are cleaned up automatically once the test finishes or is stopped.</p>
+    </section>
+
+    <section class="faq-card" id="permissions">
+        <div class="faq-card-header">
+            <h3>Android Permissions</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <ul>
+            <li><strong>Storage / All Files Access:</strong> Required to scan folder sizes, analyze files by type, and let you copy, move, rename, or delete files. All file metadata stays strictly on your device.</li>
+            <li><strong>App Usage Access:</strong> Required by Android to calculate the full storage size (app + data + cache) used by each installed app in App Analyzer. Without it, Android only exposes the base APK size.</li>
+        </ul>
+    </section>
+
+    <section class="faq-card" id="purchase-issues">
+        <div class="faq-card-header">
+            <h3>Purchase Issues</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <p>The most common issue occurs when a purchase is charged/completed, but premium features are not immediately unlocked. The app relies on the Google Play Store app to sync purchases, which can sometimes be delayed.</p>
+        <div class="callout">
+            <strong>You don't have to purchase again</strong> if this happens.
+        </div>
+        <p><strong>Try these steps:</strong></p>
+        <ul>
+            <li>On the <strong>Premium</strong> screen, open <strong>Help</strong> and tap <strong>Premium Check</strong>. The app will reset and exit—relaunch it to force a fresh purchase check from Google Play.</li>
+            <li>Wait 24 to 48 hours if Google Play purchase sync is delayed.</li>
+            <li>Open Recents, close all apps, and open the Google Play Store app once.</li>
+            <li>Force stop the Google Play Store app, then open it once.</li>
+            <li>Clear the Play Store cache: <strong>Android Settings &rarr; Apps &rarr; Google Play Store &rarr; Storage &rarr; Clear cache</strong>, then open the Play Store once.</li>
+            <li>Verify you are using the same Google account from which the purchase was made.</li>
+            <li>Try restarting your device or reinstalling the app, then open the Play Store once.</li>
+            <li>Confirm you have an active internet connection and (if available) test on another device.</li>
+            <li>Check that you received the purchase confirmation email from Google confirming the charge went through.</li>
+            <li>If none of the above works, <a href="mailto:lakshman5876@gmail.com">send me an email</a> with your purchase email or Google Play order ID and I will verify your purchase status.</li>
+        </ul>
+    </section>
+
+    <section class="faq-card" id="widget-issues">
+        <div class="faq-card-header">
+            <h3>General Widget Issues</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <ul>
+            <li><strong>Using widgets:</strong> Single-tap a widget to refresh storage stats immediately; double-tap a widget to open the app and widget options (Dark, Light, or Transparent theme and Bar/Circular sizing).</li>
+            <li><strong>Widgets freezing:</strong> Tap the widget to refresh, open and exit the app, or restart your device.</li>
+            <li>If the app has been moved to an SD card, move it back to internal storage. Widgets will not work reliably when installed on an SD card.</li>
+            <li>Battery savers, memory optimizers, or task killers may block widget updates—try temporarily disabling them or excluding Storage Space.</li>
+            <li>Try adjusting your launcher grid (default layouts like 4&times;4 or 5&times;5 work best) or test with a different launcher.</li>
+            <li>Try reinstalling the app if the widget remains unresponsive.</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="../index.html">Home</a>
+            <a href="pt-privacy-policy.html">Privacy Policy</a>
+            <a href="about.html">About &amp; Credits</a>
+            <a href="mailto:lakshman5876@gmail.com">Support Email</a>
+        </nav>
+        <p class="footer-legal">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    </div>
+</footer>
+
 </body>
 
 </html>

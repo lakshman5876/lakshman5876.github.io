@@ -1,38 +1,51 @@
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <title>About</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#157878">
-  <link rel="stylesheet" href="../assets/css/style.css">
-  <link rel="stylesheet" href="../assets/css/mycustom.css">
-  <link rel="shortcut icon" type="image/png" href="favicon.png">
+    <meta charset="UTF-8">
+    <title>404 — Page Not Found</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/mycustom.css">
+    <link rel="shortcut icon" type="image/png" href="/favicon.png">
 </head>
 
 <body>
+<header class="page-header">
+    <div class="header-inner">
+        <h1 class="project-name">App Portfolio</h1>
+        <nav class="header-nav" aria-label="Main navigation">
+            <a href="/" class="btn">Home</a>
+            <a href="/pages/about.html" class="btn">About &amp; Credits</a>
+        </nav>
+    </div>
+</header>
 
-  <style type="text/css" media="screen">
-    .container {
-      margin: 10px auto;
-      max-width: 600px;
-      text-align: center;
-    }
+<main class="main-content main-content--cards">
+    <section class="card error-card">
+        <p class="error-code" aria-hidden="true">404</p>
+        <h2>Page not found</h2>
+        <p>The page you requested could not be found. It may have been moved or the link may be mistyped.</p>
+        <div class="button-row" style="justify-content: center; border-top: 0; padding-top: 0.5rem;">
+            <a href="/" class="custom-button custom-button--primary">Back to Home</a>
+            <a href="/pages/nss_faqs.html" class="custom-button">Signal Strength FAQs</a>
+            <a href="/pages/pt_faqs.html" class="custom-button">Storage Space FAQs</a>
+            <a href="/pages/gsw_faqs.html" class="custom-button">Compass &amp; GPS FAQs</a>
+        </div>
+    </section>
+</main>
 
-    h1 {
-      margin: 30px 0;
-      font-size: 4em;
-      line-height: 1;
-      letter-spacing: -1px;
-    }
-  </style>
-
-  <div class="container">
-    <h1>404</h1>
-
-    <p><strong>Page not found :(</strong></p>
-    <p>The requested page could not be found.</p>
-  </div>
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="/">Home</a>
+            <a href="/pages/about.html">About &amp; Credits</a>
+            <a href="mailto:lakshman5876@gmail.com">Support Email</a>
+        </nav>
+        <p class="footer-legal">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    </div>
+</footer>
 </body>
 
 </html>
