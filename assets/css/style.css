@@ -92,6 +92,8 @@ html {
     font-size: 16px;
     line-height: 1.65;
     -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    text-size-adjust: 100%;
     scroll-behavior: smooth;
 }
 
@@ -424,30 +426,31 @@ button:focus-visible {
    ========================================================================== */
 @media screen and (max-width: 640px) {
     .page-header {
-        padding: 1.75rem 1rem 1.9rem;
+        padding: 24px 16px 26px;
     }
 
     .page-header img {
-        width: 64px;
-        height: 64px;
+        width: 60px;
+        height: 60px;
         border-radius: 16px;
     }
 
     .main-content {
         width: auto;
-        margin: 1rem 0.75rem 1.75rem;
-        padding: 1.35rem 1.15rem;
+        margin: 14px 12px 24px;
+        padding: 18px 16px;
         border-radius: var(--radius-md);
     }
 
     .main-content.main-content--cards {
         width: 100%;
-        margin: 1.15rem auto 1.75rem;
-        padding: 0 0.85rem;
+        margin: 16px auto 24px;
+        padding: 0 12px;
     }
 
     .btn {
-        padding: 0.45rem 0.95rem;
-        font-size: 0.88rem;
+        padding: 8px 14px;
+        min-height: 38px;
+        font-size: 0.86rem;
     }
 }
