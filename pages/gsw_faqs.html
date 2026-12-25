@@ -3,8 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Compass and GPS Tools — FAQs</title>
-    <meta name="description" content="Frequently asked questions, compass calibration, GPS fix tips, purchase troubleshooting, and satellite technical notes for Compass and GPS Tools on Android.">
+    <title>Compass &amp; GPS — FAQs</title>
+    <meta name="description" content="Frequently asked questions, compass calibration, True North declination, multi-constellation GNSS satellites, waypoints, trip speedometer, and purchase help for Compass &amp; GPS on Android.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0f172a">
     <link rel="stylesheet" href="../assets/css/style.css">
@@ -16,9 +16,9 @@
 
 <header id="top" class="page-header">
     <div class="header-inner">
-        <img src="../assets/gs.png" alt="Compass and GPS Tools app icon">
-        <h1 class="project-name">Compass and GPS Tools FAQs</h1>
-        <p class="project-tagline">Compass calibration, GPS fixes, purchase help &amp; satellite notes</p>
+        <img src="../assets/gs.png" alt="Compass &amp; GPS app icon">
+        <h1 class="project-name">Compass &amp; GPS FAQs</h1>
+        <p class="project-tagline">Compass calibration, GNSS satellites, waypoints, trip tracking &amp; purchase help</p>
         <nav class="header-nav" aria-label="Main navigation">
             <a href="../index.html" class="btn">Home</a>
             <a href="gps-privacy-policy.html" class="btn">Privacy Policy</a>
@@ -33,8 +33,9 @@
         <p class="faq-toc-title">On this page</p>
         <ul>
             <li><a href="#what-it-does">Features overview</a></li>
-            <li><a href="#compass-calibration">Compass calibration</a></li>
-            <li><a href="#gps-fix">GPS fix &amp; accuracy</a></li>
+            <li><a href="#compass-calibration">Compass calibration &amp; True North</a></li>
+            <li><a href="#gps-fix">GPS fix &amp; GNSS satellites</a></li>
+            <li><a href="#waypoints-and-trip">Waypoints, Solar &amp; Trip Computer</a></li>
             <li><a href="#purchase-issues">Purchase issues</a></li>
             <li><a href="#tech-notes">Tech notes</a></li>
         </ul>
@@ -46,21 +47,25 @@
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
         <ul>
-            <li><strong>Compass &amp; Navigation:</strong> Live magnetic heading, optional target heading indicator, course over ground, speed, altitude, accuracy, latitude, and longitude.</li>
-            <li><strong>GNSS Satellite Monitor:</strong> Real-time sky azimuth plot and satellite signal-strength bar chart so you can see how many satellites are tracked and used in the fix.</li>
-            <li><strong>Flexible Units:</strong> Switch between Metric, Imperial, and Nautical (Knots) units from the navigation drawer.</li>
+            <li><strong>Precision Compass:</strong> Tilt-compensated heading (gyro-fused when available), True North vs. Magnetic North with automatic magnetic declination, built-in 2D bubble level, live magnetic field strength (&micro;T), solar azimuth indicator, quick cardinal/heading target lock, and live speed, altitude, course, and accuracy tiles.</li>
+            <li><strong>Multi-Constellation GNSS Satellites:</strong> Real-time polar Sky View (North-Up or Heading-Up), Signal Bars (C/N0 in dB-Hz), and detailed Satellite List across GPS, GLONASS, Galileo, BeiDou, QZSS, and NavIC with Used-in-Fix indicators and dual-frequency (L5/E5a/B2a) detection.</li>
+            <li><strong>Location, Coordinates &amp; Waypoints:</strong> Live coordinates in DMS, Decimal Degrees (DD), Degrees Decimal Minutes (DDM), and UTM with one-tap Copy, Share, and Open in Maps; horizontal spirit-level clinometer; 100% offline Sunrise, Sunset, Solar Noon, and Daylight times; plus Saved Waypoints (e.g., Parked Car, Camp, Trailhead) with live distance and compass tracking.</li>
+            <li><strong>Trip Computer &amp; Speedometer:</strong> Animated live speedometer arc, distance, elapsed and moving time, average and max speed, current/min/max altitude, elevation gain, live speed profile chart, and an optional Keep Screen Awake toggle.</li>
+            <li><strong>Flexible Units:</strong> Switch between Metric (km/h, m), Imperial (mph, ft), and Nautical (Knots) units anytime from the navigation drawer.</li>
         </ul>
     </section>
 
     <section class="faq-card" id="compass-calibration">
         <div class="faq-card-header">
-            <h3>Compass Calibration &amp; Accuracy</h3>
+            <h3>Compass Calibration, True North &amp; Sensors</h3>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
         <ul>
-            <li><strong>Figure-of-8 calibration:</strong> If the app warns that the compass needs calibration (or heading drifts), hold your phone flat and smoothly wave it in a figure-of-8 motion several times while tilting it along all axes.</li>
-            <li><strong>Magnetic interference:</strong> Magnetic phone cases, car mounts, metal desks, laptops, and speakers distort the magnetometer sensor. Move away from strong magnets or metal objects for accurate readings.</li>
-            <li><strong>Heading vs. Course:</strong> <em>Heading</em> comes from your phone's magnetic compass (the direction the device is pointing), whereas <em>Course</em> comes from GPS movement (the direction you are actually traveling).</li>
+            <li><strong>Figure-of-8 calibration:</strong> If the app warns that the compass needs calibration (or heading drifts), hold your phone away from metal and smoothly wave it in a figure-of-8 motion several times while tilting it along all axes.</li>
+            <li><strong>Magnetic interference (&micro;T badge):</strong> Earth's natural magnetic field is typically 25–65 &micro;T. Magnetic phone cases, car mounts, laptops, and speakers push the field outside this range and distort the magnetometer. Watch the live &micro;T pill on the compass screen—it highlights in amber when interference is detected.</li>
+            <li><strong>True North vs. Magnetic North:</strong> Once a GPS fix is acquired, the app computes local magnetic declination automatically. Tap the <strong>True N / Mag N</strong> pill on the compass card (or toggle <em>True North</em> in the drawer) to switch between True North and Magnetic North.</li>
+            <li><strong>Heading vs. Course:</strong> <em>Heading</em> comes from your phone's compass sensors (the direction the device is pointing), whereas <em>Course</em> comes from GPS movement (the direction you are actually traveling).</li>
+            <li><strong>Devices without a compass sensor:</strong> Some budget phones and tablets do not include a hardware magnetometer. Compass &amp; GPS still installs and runs on those devices—the compass dial automatically falls back to GPS Course-Over-Ground (<em>GPS COG</em>) while moving, and all GNSS satellite, coordinate, waypoint, solar, and trip speedometer tools work normally.</li>
         </ul>
     </section>
 
@@ -71,8 +76,21 @@
         </div>
         <ul>
             <li><strong>Move outdoors:</strong> Satellite signals are very weak and are easily blocked by roofs, concrete walls, and dense foliage. For the first fix, stand outdoors with a clear view of the sky.</li>
-            <li><strong>Check permissions &amp; toggle:</strong> Ensure <strong>Precise Location</strong> permission is granted and the system <strong>Location</strong> toggle is turned on in Android Quick Settings. If a red warning indicator appears on the main screen, tap it to inspect and resolve detected issues.</li>
+            <li><strong>Check permissions &amp; toggle:</strong> Ensure <strong>Precise Location</strong> permission is granted and the system <strong>Location</strong> toggle is turned on in Android Quick Settings. If a warning banner appears on the Compass or Satellites screen, tap it to inspect and fix detected issues.</li>
             <li><strong>Cold start vs. warm start:</strong> If GPS has been off for a long time (or you traveled far), acquiring a first fix can take 30–90 seconds while fresh satellite ephemeris data is downloaded.</li>
+            <li><strong>Used in Fix vs. In View:</strong> On the Satellites screen, solid bars and halo-ringed dots indicate satellites actively used in your position fix; outlined bars/rings are tracked satellites not yet used in the fix.</li>
+        </ul>
+    </section>
+
+    <section class="faq-card" id="waypoints-and-trip">
+        <div class="faq-card-header">
+            <h3>Waypoints, Offline Sun Times &amp; Trip Computer</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <ul>
+            <li><strong>Saving &amp; tracking waypoints:</strong> Open the <strong>Location</strong> tab and tap <strong>Save Spot</strong> to store your current GPS coordinates (or enter custom coordinates manually). Tap <strong>Track</strong> on any saved waypoint to lock a live bearing pointer and distance readout onto the Compass dial. All waypoints are stored strictly on your device.</li>
+            <li><strong>Offline Sunrise &amp; Sunset:</strong> Sunrise, Sunset, Solar Noon, Daylight length, and current Sun Azimuth/Elevation are computed locally from your GPS coordinates and date using standard astronomical equations—no internet connection is required.</li>
+            <li><strong>Trip recording &amp; jitter filtering:</strong> On the <strong>Trip</strong> tab, press <strong>Start</strong> to record distance, speed, and elevation gain (recording continues while you browse other tabs in the app). Small stationary GPS drift is filtered out automatically so standing still does not inflate distance.</li>
         </ul>
     </section>
 
@@ -104,11 +122,12 @@
             <h2>Tech Notes</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
-        <h3>What are Almanac and Ephemeris?</h3>
+        <h3>What are Almanac, Ephemeris, and Dual-Frequency (L5)?</h3>
         <ul>
-            <li><strong>Almanac:</strong> Long-term, approximate orbital data for the entire satellite constellation. It typically stays valid for several months and helps the receiver know which satellites should be overhead.</li>
-            <li><strong>Ephemeris:</strong> Short-term, high-precision orbital and clock data for each satellite, typically valid for a couple of hours. The GNSS receiver needs at least 4 satellites with valid ephemeris to compute a 3D position fix.</li>
-            <li><strong>Better fixes:</strong> The more satellites visible with strong signal-to-noise ratio (C/N0) and valid ephemeris—well spread across the sky azimuth chart—the faster the fix and the better the positional accuracy.</li>
+            <li><strong>Almanac (ALM):</strong> Long-term, approximate orbital data for the entire satellite constellation. It typically stays valid for several months and helps the receiver know which satellites should be overhead.</li>
+            <li><strong>Ephemeris (EPH):</strong> Short-term, high-precision orbital and clock data for each satellite, typically valid for a couple of hours. The GNSS receiver needs at least 4 satellites with valid ephemeris to compute a 3D position fix.</li>
+            <li><strong>Dual-Frequency (L5 / E5a / B2a):</strong> Modern smartphones can receive secondary L5-band GNSS signals alongside traditional L1 signals. When your device tracks L5/E5a/B2a satellites, Compass &amp; GPS displays an <strong>L5/Dual</strong> badge—dual-frequency reception reduces ionospheric error and multipath reflections in cities and canyons.</li>
+            <li><strong>Better fixes:</strong> The more satellites visible with strong signal-to-noise ratio (C/N0 in dB-Hz) and valid ephemeris—well spread across the sky azimuth chart—the faster the fix and the better the positional accuracy.</li>
         </ul>
     </section>
 
