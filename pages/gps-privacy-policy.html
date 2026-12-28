@@ -22,7 +22,7 @@
             <h3>Compass and GPS Tools</h3>
             <p>by Lakshman (Developer)</p>
             <p>Email: lakshman5876@gmail.com</p>
-            <p>Last modified: December 23, 2026</p>
+            <p>Last modified: December 27, 2026</p>
 
             <p>The developer attaches great importance to protecting your privacy. Before using this Android app, please read the following disclosures carefully.</p>
 
@@ -30,19 +30,22 @@
             <p>The free version of this app integrates the Google Mobile Ads SDK (Google AdMob) to display banner advertisements. To serve, personalize, measure, and prevent fraud on ads, Google AdMob and its advertising partners may collect and share data including approximate location (such as inferred from your IP address), device or other identifiers (such as App Set ID or Advertising ID), app interactions, crash logs, and diagnostics. This data is transmitted securely to Google and its ad partners.</p>
             <p>In applicable regions (such as the EEA, UK, and certain US states), you will be presented with a Google User Messaging Platform (UMP) consent prompt and can update your ad privacy choices at any time from the app menu. For more details, please review <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-            <h3>2. Crash Reports (Firebase Crashlytics)</h3>
-            <p>If you opt in via the Crash reporting setting in the app's Privacy settings / Disclosures dialog, anonymous crash reports (such as app version, device state, and stack traces) are transmitted securely to Google Firebase Crashlytics to help diagnose and fix bugs. This data does not include personally identifiable information, and you can change your preference at any time in the app.</p>
+            <h3>2. Crash Reports, Remote Configuration &amp; Diagnostics (Firebase)</h3>
+            <p>This app uses the following Google Firebase services for stability and configuration:</p>
+            <ul>
+                <li><b>Firebase Crashlytics:</b> Collects anonymous crash logs and diagnostic information (such as app version, device model, OS version, and stack traces) on release builds to help diagnose and fix bugs.</li>
+                <li><b>Firebase Remote Config:</b> Fetches non-personal configuration parameters (such as feature flags and version settings).</li>
+                <li><b>Firebase Realtime Database:</b> When remote diagnostics are enabled, uploads limited anonymous lifecycle or diagnostic logs tagged with a randomly generated per-install UUID and app version.</li>
+            </ul>
+            <p>These services do not collect your name, email address, or other personally identifiable information. Learn more in the <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security documentation</a>.</p>
 
-            <h3>3. Remote Configuration &amp; Diagnostics (Firebase)</h3>
-            <p>This app uses Google Firebase Remote Config to fetch non-personal configuration parameters (such as feature flags and version settings) and Google Firebase Realtime Database to upload limited anonymous lifecycle or diagnostic logs (tagged with a randomly generated per-install UUID and app version) when remote debugging is enabled. These services do not collect personally identifiable information. Learn more in the <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security documentation</a>.</p>
-
-            <h3>4. In-App Purchases</h3>
+            <h3>3. In-App Purchases</h3>
             <p>Optional premium upgrades (ad-free experience) are processed securely through Google Play Billing. The developer does not receive or store your payment card or financial information.</p>
 
-            <h3>5. Accounts &amp; Data Deletion</h3>
+            <h3>4. Accounts &amp; Data Deletion</h3>
             <p>This app does not require or offer user account creation, and the developer does not collect personally identifiable information. Because crash and diagnostic records are anonymous and not linked to your identity, no user-initiated account or data deletion mechanism is applicable.</p>
 
-            <h3>6. App Permissions</h3>
+            <h3>5. App Permissions</h3>
             <p><b>Location permission:</b> Required to display GPS satellite signals, coordinates, altitude, speed, course, and accuracy. Precise GPS location data stays strictly on your device, is only used for displaying information to you, and is not collected or transmitted. Your device will prompt you for approval when needed.</p>
         </section>
     </body>

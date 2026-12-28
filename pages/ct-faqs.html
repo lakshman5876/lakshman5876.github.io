@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Charger &amp; Cable Tester — FAQs</title>
+    <meta name="description" content="Frequently asked questions, ideal battery range, charger vs. cable cross-testing, and USB-PD measurement notes for Charger &amp; Cable Tester on Android.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/mycustom.css">
+    <link rel="shortcut icon" type="image/png" href="../favicon.png">
+</head>
+
+<body>
+
+<header id="top" class="page-header">
+    <div class="header-inner">
+        <img src="../assets/ct.png" alt="Charger &amp; Cable Tester app icon">
+        <h1 class="project-name">Charger &amp; Cable Tester FAQs</h1>
+        <p class="project-tagline">20-second load testing, Charger &times; Cable comparison &amp; battery measurement guide</p>
+        <nav class="header-nav" aria-label="Main navigation">
+            <a href="../index.html" class="btn">Home</a>
+            <a href="ct-privacy-policy.html" class="btn">Privacy Policy</a>
+            <a href="about.html" class="btn">About &amp; Credits</a>
+        </nav>
+    </div>
+</header>
+
+<main class="main-content main-content--cards">
+
+    <nav class="faq-toc" aria-label="FAQ sections">
+        <p class="faq-toc-title">On this page</p>
+        <ul>
+            <li><a href="#what-it-does">Features overview</a></li>
+            <li><a href="#ideal-conditions">Ideal battery range &amp; out-of-range tests</a></li>
+            <li><a href="#cross-testing">Comparing chargers vs. cables</a></li>
+            <li><a href="#rated-vs-measured">Why measured watts differ from the label</a></li>
+            <li><a href="#tech-notes">Tech notes &amp; sensor quirks</a></li>
+        </ul>
+    </nav>
+
+    <section class="faq-card" id="what-it-does">
+        <div class="faq-card-header">
+            <h3>What can the app do?</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <ul>
+            <li><strong>Guided 20-Second Load Test:</strong> Plug in any charger and cable pair, select them on the <strong>Test</strong> screen, and run a 20-second test to measure live and peak power (W), current (mA), battery voltage (V), charge level (%), and battery temperature (&deg;C).</li>
+            <li><strong>Charger &times; Cable Test Matrix:</strong> The <strong>Results</strong> tab groups every charger and cable combination you own, displaying peak measured power and current, <em>Pending</em> pairs you have not tested yet, or <em>Out of Range</em> flags with one-tap jump straight back to test that pair.</li>
+            <li><strong>My Gear Inventory:</strong> Save all of your wall adapters, power banks, car chargers, and USB cables in the <strong>My Gear</strong> tab with optional rated wattage, cable length, port/connector type, and notes. Each item automatically shows its highest measured power and current across your tests.</li>
+            <li><strong>100% On-Device:</strong> No account is required, no sensitive permissions are requested, and your gear inventory and test history stay privately on your phone.</li>
+        </ul>
+    </section>
+
+    <section class="faq-card" id="ideal-conditions">
+        <div class="faq-card-header">
+            <h3>Ideal Battery Range &amp; Out-of-Range Tests</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <ul>
+            <li><strong>Why battery level matters:</strong> Lithium-ion batteries draw maximum current during the constant-current phase (roughly <strong>15%–65%</strong>, and still reliable up to <strong>79%</strong>). Above <strong>80%</strong>, your phone intentionally tapers charging speed to protect battery health—so even a 65W charger will appear slow.</li>
+            <li><strong>Why temperature matters:</strong> When battery temperature rises above <strong>38&deg;C</strong>, Android and the charging IC thermally throttle power regardless of how good your charger or cable is.</li>
+            <li><strong>Out-of-Range protection:</strong> You can still run a test when your battery is &ge;80% or warm (&gt;38&deg;C), and the app labels it <strong>Out of Range</strong>. If you already have a valid in-range test for that pair, an out-of-range test will never overwrite your good result; conversely, a later in-range test automatically replaces an earlier out-of-range reading.</li>
+            <li><strong>Warm-up &amp; settle window:</strong> After plugging in, the app waits 2 seconds before enabling <strong>Start</strong>, and automatically discards the first ~4 seconds of each 20-second run so USB-PD / PPS voltage negotiation finishes before peak power is recorded.</li>
+        </ul>
+    </section>
+
+    <section class="faq-card" id="cross-testing">
+        <div class="faq-card-header">
+            <h3>How to Tell Whether the Charger or Cable Is Slow</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <p>Charging speed is always limited by the weaker of the two components—either the wall adapter or the cable. To isolate a weak cable or underperforming brick:</p>
+        <ul>
+            <li>Add at least two chargers and two cables in <strong>My Gear</strong> (or with the <strong>+</strong> button on the <strong>Test</strong> screen).</li>
+            <li>Test <strong>Charger A + Cable 1</strong>, then swap only the cable to test <strong>Charger A + Cable 2</strong>. If Cable 1 hits 18W while Cable 2 caps at 5W on the same charger, Cable 2 is the bottleneck.</li>
+            <li>Swap only the charger (<strong>Charger B + Cable 1</strong>) to verify Charger B against a cable you already proved can carry high power.</li>
+            <li>Open the <strong>Results</strong> tab to view all tested and pending combinations side by side, clear individual pair readings if needed, or tap <strong>Test</strong> on any row to pre-select that exact pair.</li>
+        </ul>
+    </section>
+
+    <section class="faq-card" id="rated-vs-measured">
+        <div class="faq-card-header">
+            <h3>Why Is Measured Power Lower Than My Charger's Wattage Label?</h3>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <div class="callout">
+            <strong>Expected behavior:</strong> A 30W or 65W charger rarely reads 30W or 65W at the battery sensor—what matters is comparing your chargers and cables consistently on the same phone.
+        </div>
+        <ul>
+            <li><strong>Phone charging limit:</strong> Your phone only draws as much power as its own charging controller supports (for example, a phone capped at 25W will never pull 65W from a 65W laptop brick).</li>
+            <li><strong>Net battery power:</strong> Android's battery fuel gauge reports net current entering the battery cell, not wall power. Energy used to run the screen, radios, and CPU while testing—plus ~10–15% voltage-conversion heat loss—is already subtracted.</li>
+            <li><strong>Protocol mismatch:</strong> Proprietary fast-charge standards (such as Warp/VOOC/SuperCharge) may fall back to standard 5V–18W USB-PD when paired with a third-party adapter or cable.</li>
+        </ul>
+    </section>
+
+    <section class="faq-card" id="tech-notes">
+        <div class="faq-card-header">
+            <h2>Tech Notes</h2>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <h3>How Measurements Work</h3>
+        <ul>
+            <li><strong>Android BatteryManager API:</strong> The app reads battery current (<code>BATTERY_PROPERTY_CURRENT_NOW</code>) and battery voltage directly from Android's hardware fuel gauge every 500 ms and calculates net charging power (<code>W = V &times; A</code>).</li>
+            <li><strong>Manufacturer sign &amp; unit normalization:</strong> Some Android phones report charging current in milliamps instead of microamps, or invert the positive/negative sign. Charger &amp; Cable Tester normalizes these device quirks automatically.</li>
+            <li><strong>Devices without a live current sensor:</strong> A small number of budget devices do not expose instantaneous battery current through Android's fuel gauge. On those devices, the app notifies you when the battery current sensor does not report a reading.</li>
+            <li><strong>Need help or spotted a device quirk?</strong> <a href="mailto:lakshman5876@gmail.com">Send me an email</a> with your device model and Android version.</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="../index.html">Home</a>
+            <a href="ct-privacy-policy.html">Privacy Policy</a>
+            <a href="about.html">About &amp; Credits</a>
+            <a href="mailto:lakshman5876@gmail.com">Support Email</a>
+        </nav>
+        <p class="footer-legal">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    </div>
+</footer>
+
+</body>
+
+</html>
