@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Signal Strength — FAQs</title>
-    <meta name="description" content="Frequently asked questions, troubleshooting tips, permissions, 5G/Wi-Fi notes, and technical reference for Signal Strength on Android.">
+    <meta name="description" content="Frequently asked questions and guides for Signal Strength on Android: real-time 5G/4G/Wi-Fi signal meters, Offline &amp; AI Signal Analyzer, Wi-Fi channels, widgets, Multi-SIM &amp; eSIM, 5G NSA/SA, permissions, purchases, and dBm reference.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0f172a">
     <link rel="stylesheet" href="../assets/css/style.css">
@@ -18,7 +18,7 @@
     <div class="header-inner">
         <img src="../assets/ss.png" alt="Signal Strength app icon">
         <h1 class="project-name">Signal Strength FAQs</h1>
-        <p class="project-tagline">Troubleshooting, permissions, widgets &amp; signal reference</p>
+        <p class="project-tagline">Live 5G/LTE &amp; Wi-Fi meters, AI/offline analyzer, widgets, troubleshooting &amp; dBm reference</p>
         <nav class="header-nav" aria-label="Main navigation">
             <a href="../index.html" class="btn">Home</a>
             <a href="ss-privacy-policy.html" class="btn">Privacy Policy</a>
@@ -32,133 +32,89 @@
     <nav class="faq-toc" aria-label="FAQ sections">
         <p class="faq-toc-title">On this page</p>
         <ul>
-            <li><a href="#what-can-do">What can the app do?</a></li>
+            <li><a href="#overview">Features overview</a></li>
             <li><a href="#ai-analyzer">Offline &amp; AI Analyzer</a></li>
+            <li><a href="#widgets">Widgets &amp; Status Bar</a></li>
+            <li><a href="#wifi-guide">Wi-Fi signal &amp; channels</a></li>
+            <li><a href="#cellular-5g-sim">5G (NSA/SA), Multi-SIM &amp; eSIM</a></li>
+            <li><a href="#permissions">Permissions &amp; privacy</a></li>
             <li><a href="#purchase-issues">Purchase issues</a></li>
-            <li><a href="#widget-issues">Widget issues</a></li>
-            <li><a href="#android-permissions">Android permissions</a></li>
-            <li><a href="#update-rate">Widget update rate</a></li>
-            <li><a href="#dual-sim">Dual SIM</a></li>
-            <li><a href="#wifi-issues">Wi-Fi issues</a></li>
-            <li><a href="#cellular-issues">Cellular 5G issues</a></li>
-            <li><a href="#tech-notes">Tech notes</a></li>
+            <li><a href="#tech-notes">Signal reference &amp; tech notes</a></li>
         </ul>
     </nav>
 
-    <section class="faq-card" id="what-can-do">
+    <section class="faq-card" id="overview">
         <div class="faq-card-header">
-            <h3>What can the app do?</h3>
+            <h2>What can Signal Strength do?</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
+        <p>Signal Strength gives you real-time, accurate signal readings (dBm) instead of vague signal bars—helping you locate the strongest 5G, 4G LTE, and Wi-Fi spots in your home or office and diagnose slow connections.</p>
         <ul>
-            <li>Locate areas with strong signal strength and fast data at your home or office using high-resolution live meters.</li>
-            <li>Check network speeds across Cellular (3G, 4G LTE, 5G) and Wi-Fi (2.4, 5, and 6 GHz).</li>
-            <li>Measure network latency (ping/delay) and inspect Wi-Fi channel interference.</li>
-            <li>Track signal history with charts and background logging, view advanced telephony/Wi-Fi details, and monitor status-bar or home-screen widgets.</li>
+            <li><strong>Real-Time Signal Meter:</strong> Monitor 5G (NSA &amp; SA), 4G LTE, 3G, 2G, and Wi-Fi in intuitive Simple Mode or technical dBm Mode (RSRP, RSSI), with Multi-SIM &amp; eSIM support across all active subscriptions and hands-free audio tone feedback while walking around.</li>
+            <li><strong>Offline &amp; AI Signal Analyzer:</strong> One-tap diagnostics with instant offline analysis or optional AI-powered recommendations—pick optional symptom tags for advice tailored to your current connection.</li>
+            <li><strong>Wi-Fi Channel &amp; Interference Analyzer:</strong> Scan nearby 2.4, 5, and 6 GHz networks to spot crowded channels, channel width, vendor, and signal strength so you can pick the cleanest router channel.</li>
+            <li><strong>Speed &amp; Latency Diagnostics:</strong> Test download throughput on Wi-Fi or cellular (including custom test hosts/URLs) and monitor live ping latency and jitter with continuous auto-check mode.</li>
+            <li><strong>Live Charts, Logging &amp; Advanced Info:</strong> Plot Wi-Fi and all active SIMs/eSIMs simultaneously, record 24-hour signal logs across rooms, and inspect 5G/LTE bands, Carrier Aggregation, RSRP/RSRQ/SINR, PCI, ARFCN, Timing Advance, nearby Cell Towers, Satellite (NTN) status, Wi-Fi 6/7 (MLO), IPv4/IPv6, MTU, and Private DNS.</li>
+            <li><strong>Widgets &amp; Status-Bar Monitor (Premium):</strong> Track live signal strength or latency from customizable home-screen widgets and a persistent status-bar notification.</li>
         </ul>
         <div class="callout callout--warn">
-            <strong>Important:</strong> Apps <strong>cannot</strong> boost your signal strength. Signal quality depends on physical obstructions (walls, buildings), distance from the cell tower or router, phone hardware quality, and carrier/router transmission power.
+            <strong>Important:</strong> No app can physically <strong>boost</strong> your signal strength. Reception depends on walls and obstructions, distance from the tower or router, phone hardware, and carrier/router transmit power.
         </div>
-        <ul>
-            <li>Even in a low-signal zone, certain spots in your home or office often have usable reception—this app helps you pinpoint those spots.</li>
-            <li>If you still cannot find a reliable signal, you may need to switch carriers/routers, test with a different phone, or consider external hardware such as cellular signal boosters, Wi-Fi mesh systems, or Wi-Fi repeaters.</li>
-        </ul>
+        <p>Even in a weak-signal area, specific corners or windows often have usable reception—Signal Strength helps you pinpoint them. If no spot is reliable, consider switching carriers/routers, testing another phone, or adding hardware such as a cellular booster, Wi-Fi mesh system, or repeater.</p>
     </section>
 
     <section class="faq-card" id="ai-analyzer">
         <div class="faq-card-header">
-            <h3>Offline &amp; AI Signal Analyzer</h3>
+            <h2>Offline &amp; AI Signal Analyzer</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
-        <p>The Signal Analyzer evaluates your current Wi-Fi or cellular reading and offers practical troubleshooting advice.</p>
+        <p>The Signal Analyzer evaluates your live Wi-Fi or cellular readings and provides plain-language troubleshooting tips.</p>
         <ul>
-            <li><strong>Offline mode</strong> runs locally on your device without sending any data over the network.</li>
-            <li><strong>AI mode</strong> is strictly optional and only runs when you choose AI mode and start an analysis. It sends an anonymous technical snapshot (signal dBm, network type, link speed, frequency, latency, dual-SIM state, and any issue categories you select) to generate tailored recommendations—no Wi-Fi names (SSIDs), phone numbers, or GPS coordinates are included.</li>
+            <li><strong>Offline Mode:</strong> Runs 100% locally on your device with zero data sent over the network.</li>
+            <li><strong>AI Mode (strictly optional):</strong> Only runs when you choose AI mode and start an analysis. It sends an anonymous technical snapshot (signal dBm, network type, link speed, frequency, latency, multi-SIM / eSIM state, and any issue categories you pick) to generate tailored recommendations—no Wi-Fi names (SSIDs), phone numbers, or GPS coordinates are included.</li>
         </ul>
     </section>
 
-    <section class="faq-card" id="purchase-issues">
+    <section class="faq-card" id="widgets">
         <div class="faq-card-header">
-            <h3>Purchase Issues</h3>
+            <h2>Home-Screen Widgets &amp; Status Bar (Premium)</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
-        <p>The most common issue occurs when a purchase is completed/charged, but premium features are not immediately unlocked. The app relies on the Google Play Store app to sync purchases, which can occasionally be delayed—especially after switching devices or updating Android.</p>
-        <div class="callout">
-            <strong>You don't have to purchase again</strong> if this happens.
+        <p>Premium unlocks customizable home-screen widgets and the live status-bar signal monitor notification (with configurable units and refresh intervals). To keep compact widget and notification layouts readable, home-screen widgets and the status-bar monitor display Wi-Fi and up to <strong>2 active SIMs (SIM 1 &amp; SIM 2)</strong>, while all in-app screens display every active SIM and eSIM.</p>
+        <div class="spec-grid">
+            <div class="spec-chip">
+                <span class="spec-chip-label">Bar &amp; Flex</span>
+                <span class="spec-chip-value">Multi-metric Wi-Fi &amp; cellular cards</span>
+            </div>
+            <div class="spec-chip">
+                <span class="spec-chip-label">Oval &amp; Simple</span>
+                <span class="spec-chip-value">Compact live signal readouts</span>
+            </div>
+            <div class="spec-chip">
+                <span class="spec-chip-label">Latency Widget</span>
+                <span class="spec-chip-value">One-tap ping &amp; delay monitor</span>
+            </div>
+            <div class="spec-chip">
+                <span class="spec-chip-label">Status Bar</span>
+                <span class="spec-chip-value">Persistent live signal notification</span>
+            </div>
         </div>
-        <p><strong>Try these steps:</strong></p>
+
+        <h3>Update Rate &amp; Battery</h3>
+        <p>The app supports background widget update intervals from <strong>1 minute</strong> up to <strong>1 hour</strong>. Very short intervals prevent deep sleep, increase battery drain, and can destabilize the telephony subsystem on some devices. For the best balance of battery life and fresh readings, keep the interval at <strong>15 minutes</strong> (or longer) and tap a widget whenever you want an immediate refresh.</p>
+
+        <h3>Widget Troubleshooting</h3>
         <ul>
-            <li>On the <strong>Premium</strong> screen, expand <strong>Help</strong> and tap <strong>Premium Check</strong>. The app will reset and exit—relaunch it to force a fresh purchase check from Google Play.</li>
-            <li>Wait 24 to 48 hours if Google Play purchase sync is delayed.</li>
-            <li>Open Recents, close all apps, and open the Google Play Store app once.</li>
-            <li>Force stop the Google Play Store app, then open it once.</li>
-            <li>Clear the Play Store cache: <strong>Android Settings &rarr; Apps &rarr; Google Play Store &rarr; Storage &rarr; Clear cache</strong>, then open the Play Store once.</li>
-            <li>Verify you are signed into the same Google account used to make the purchase.</li>
-            <li>Restart your device or reinstall the app, then open Google Play Store once.</li>
-            <li>Confirm you have an active internet connection and (if available) check on another device with the same Google account.</li>
-            <li>Check that you received the purchase confirmation email from Google confirming the charge succeeded.</li>
-            <li>If none of the above resolves it, <a href="mailto:lakshman5876@gmail.com">send me an email</a> with your purchase email or Google Play order ID and I will check your purchase status.</li>
+            <li><strong>Widgets freezing or stuck:</strong> Tap the widget to trigger a refresh, open and exit the app, or restart your device.</li>
+            <li><strong>Check the red alert bell:</strong> If a <strong>red alert bell icon</strong> appears in the top bar of the main meter screen, tap it to resolve any missing permissions (such as Background Location) or system settings.</li>
+            <li><strong>Battery savers &amp; task killers:</strong> Aggressive battery optimization or memory cleaners can block background widget updates—exclude Signal Strength if updates pause.</li>
+            <li><strong>Install location &amp; launcher:</strong> Keep the app installed on internal storage (Android widgets do not run reliably from an SD card). Standard launcher grids (4&times;4 or 5&times;5) work best; if a widget stays stuck after an Android OS update, try removing and re-adding it or reinstalling the app.</li>
         </ul>
     </section>
 
-    <section class="faq-card" id="widget-issues">
+    <section class="faq-card" id="wifi-guide">
         <div class="faq-card-header">
-            <h3>Widget Issues — Things to Try</h3>
-            <a href="#top" class="back-to-top">&uarr; Top</a>
-        </div>
-        <ul>
-            <li><strong>Widgets freezing:</strong> Open and exit the app, or tap the widget to trigger a refresh.</li>
-            <li><strong>Still frozen:</strong> Restart your device.</li>
-            <li>Check if a <strong>red alert bell icon</strong> appears in the top bar of the main meter screen—tap it and resolve any missing permissions or settings.</li>
-            <li>If the app was moved to an SD card, move it back to internal storage. Android widgets do not work reliably when installed on external storage.</li>
-            <li>Check battery optimization, memory cleaners, or task killers—temporarily disable or exclude Signal Strength from aggressive battery restrictions.</li>
-            <li>Try adjusting your launcher grid (default layouts like 4&times;4 or 5&times;5 work best) or test with another launcher.</li>
-            <li>Try reinstalling the app if the widget stays stuck after an OS update.</li>
-        </ul>
-    </section>
-
-    <section class="faq-card" id="android-permissions">
-        <div class="faq-card-header">
-            <h3>Android Permissions</h3>
-            <a href="#top" class="back-to-top">&uarr; Top</a>
-        </div>
-        <ul>
-            <li><strong>Location permission (Precise):</strong> Android requires Precise Location access to read cellular tower and Wi-Fi scan details. Without it, many parts of the app will show limited or no data.</li>
-            <li><strong>Background Location permission (Android 10+):</strong> Widgets, status-bar signal indicators, background logging, and alerts operate while the app is closed, so Location must be set to <strong>Allow all the time</strong>. Choosing "While using the app" or "Only this time" prevents background updates from working.</li>
-            <li><strong>Phone permission:</strong> Required to read SIM card, cellular network type, and telephony state.</li>
-            <li><strong>Notification permission (Android 13+):</strong> Required if you enable the persistent status-bar signal indicator or signal alerts.</li>
-            <li><strong>Device Location toggle:</strong> In addition to granting Location permission, Android requires the system Location switch in Quick Settings to be turned on for cellular/Wi-Fi scan results.</li>
-        </ul>
-        <div class="callout">
-            <strong>Why does Android require Location?</strong> The app does not track your physical location, but nearby cell tower IDs and Wi-Fi router MAC addresses could theoretically be used to infer location. For that reason, Android gates cellular and Wi-Fi scan APIs behind Location permissions.
-        </div>
-    </section>
-
-    <section class="faq-card" id="update-rate">
-        <div class="faq-card-header">
-            <h3>Widget Update Rate</h3>
-            <a href="#top" class="back-to-top">&uarr; Top</a>
-        </div>
-        <p>Updating widgets too frequently is not recommended. Very short intervals prevent the device from entering deep sleep, increasing battery drain, and repeatedly querying the telephony subsystem can cause system instability on some devices.</p>
-        <p>The app supports update intervals from <strong>1 minute</strong> up to <strong>1 hour</strong>. For the best balance of battery life and fresh readings, keep the update rate at <strong>15 minutes</strong> (or longer) and tap the widget whenever you want an immediate manual refresh.</p>
-    </section>
-
-    <section class="faq-card" id="dual-sim">
-        <div class="faq-card-header">
-            <h3>Dual SIM Issues — Things to Try</h3>
-            <a href="#top" class="back-to-top">&uarr; Top</a>
-        </div>
-        <ul>
-            <li>In Android Settings, avoid leaving the default Voice SIM set to <strong>"Ask every time"</strong>—choose a default SIM instead.</li>
-            <li>Try setting both Voice and Mobile Data to the same SIM in Android Settings.</li>
-            <li>Some device manufacturers do not fully implement standard Android reporting APIs for dual-SIM or secondary LTE/5G slots.</li>
-            <li>Consider sending a debug report from the app's navigation drawer (<strong>Report Bug / Debug Report</strong>) so device-specific quirks can be investigated.</li>
-        </ul>
-    </section>
-
-    <section class="faq-card" id="wifi-issues">
-        <div class="faq-card-header">
-            <h3>Wi-Fi — Low Signal &amp; Speed</h3>
+            <h2>Wi-Fi — Low Signal, Channels &amp; Speed</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
         <div class="guide-grid">
@@ -185,19 +141,71 @@
         </div>
     </section>
 
-    <section class="faq-card" id="cellular-issues">
+    <section class="faq-card" id="cellular-5g-sim">
         <div class="faq-card-header">
-            <h3>Cellular 5G Issues (NSA vs. SA)</h3>
+            <h2>Cellular 5G (NSA vs. SA), Multi-SIM &amp; eSIM</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
-        <p>5G networks operate in two modes: <strong>5G SA (Standalone)</strong>, which connects purely to a 5G core, and <strong>5G NSA (Non-Standalone)</strong>, a hybrid mode built on top of existing 4G LTE networks where 4G is the primary anchor and 5G acts as a secondary data link.</p>
-        <p>On NSA networks, your phone only connects to the secondary 5G cell when one is in range and active. When 5G cells aren't engaged (for example, while idle or while Wi-Fi is active), the app may report <strong>LTE NSA</strong>—meaning the carrier supports NSA, but no 5G NR cell is currently carrying traffic.</p>
-        <p>Note that your phone's status bar icon may still show "5G" based on carrier or OEM display rules even when only the 4G anchor is active. If you notice unusual reporting on your device, please send feedback using the in-app debug report.</p>
+
+        <h3>5G NSA vs. 5G SA Reporting</h3>
+        <p>5G networks operate in two modes: <strong>5G SA (Standalone)</strong>, which connects purely to a 5G core, and <strong>5G NSA (Non-Standalone)</strong>, a hybrid mode built on top of 4G LTE where LTE is the primary anchor and 5G acts as a secondary data link.</p>
+        <p>On NSA networks, your phone only activates the secondary 5G NR cell when one is in range and needed. While idle or on Wi-Fi, the app may report <strong>LTE NSA</strong>—meaning your carrier supports NSA, but no 5G NR cell is currently carrying traffic—even if your phone's status bar still displays a "5G" icon based on carrier/OEM rules.</p>
+
+        <h3>Multi-SIM &amp; eSIM Support &amp; Troubleshooting</h3>
+        <ul>
+            <li><strong>All active SIMs &amp; eSIMs in-app:</strong> The Signal Meter, Live Charts &amp; Logging, Advanced Network Info, and Offline/AI Analyzer display all active physical SIM and eSIM subscriptions (including 3+ active profiles on Multiple Enabled Profiles / MEP devices). When multiple eSIMs are active, chips are numbered (e.g., <code>eSIM1</code>, <code>eSIM2</code>) to keep them distinct.</li>
+            <li><strong>Widgets &amp; status bar:</strong> Home-screen widgets and the persistent status-bar notification display up to 2 active SIMs (<code>SIM 1</code> &amp; <code>SIM 2</code>) alongside Wi-Fi so compact layouts stay readable.</li>
+            <li>In Android Settings, avoid leaving the default Voice SIM set to <strong>"Ask every time"</strong>—choose a default SIM instead.</li>
+            <li>Try setting both Voice and Mobile Data to the same SIM in Android Settings if a secondary SIM reports incomplete metrics.</li>
+            <li>Some device manufacturers do not fully implement standard Android telephony APIs for multi-SIM, eSIM, or secondary LTE/5G slots.</li>
+            <li>If you notice unusual 5G, Multi-SIM, or eSIM readings on your device, send a diagnostic report from the navigation drawer (<strong>Report Bug / Debug Report</strong>) so vendor quirks can be investigated.</li>
+        </ul>
+    </section>
+
+    <section class="faq-card" id="permissions">
+        <div class="faq-card-header">
+            <h2>Android Permissions &amp; Privacy</h2>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <ul>
+            <li><strong>Phone permission:</strong> Required to read SIM card state, cellular network technology (5G/LTE/3G/2G), and Multi-SIM / eSIM details.</li>
+            <li><strong>Precise Location permission:</strong> Required by Android to read cellular tower and nearby Wi-Fi scan details. Without it, signal and channel screens show limited or no data.</li>
+            <li><strong>Background Location permission (Android 10+):</strong> Optional—only needed if you use home-screen widgets, the persistent status-bar monitor, or background logging while the app is closed. Set Location to <strong>Allow all the time</strong> ("While using the app" or "Only this time" blocks background updates).</li>
+            <li><strong>Notification permission (Android 13+):</strong> Optional—needed if you enable the live status-bar signal monitor.</li>
+            <li><strong>Device Location toggle:</strong> In addition to app permissions, Android requires the system Location switch in Quick Settings to be enabled for cellular and Wi-Fi scan results.</li>
+        </ul>
+        <div class="callout">
+            <strong>Why does Android require Location?</strong> Signal Strength does not track or store your physical location, but nearby cell tower IDs and Wi-Fi router MAC addresses could theoretically be used to infer location—so Android gates cellular and Wi-Fi scan APIs behind Location permissions.
+        </div>
+    </section>
+
+    <section class="faq-card" id="purchase-issues">
+        <div class="faq-card-header">
+            <h2>Purchase Issues</h2>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <p>The most common issue occurs when a purchase is completed/charged, but premium features are not immediately unlocked. The app relies on the Google Play Store app to sync purchases, which can occasionally be delayed—especially after switching devices or updating Android.</p>
+        <div class="callout">
+            <strong>You don't have to purchase again</strong> if this happens.
+        </div>
+        <p><strong>Try these steps:</strong></p>
+        <ul>
+            <li>On the <strong>Premium</strong> screen, expand <strong>Help</strong> and tap <strong>Premium Check</strong>. The app will reset and exit—relaunch it to force a fresh purchase check from Google Play.</li>
+            <li>Wait 24 to 48 hours if Google Play purchase sync is delayed.</li>
+            <li>Open Recents, close all apps, and open the Google Play Store app once.</li>
+            <li>Force stop the Google Play Store app, then open it once.</li>
+            <li>Clear the Play Store cache: <strong>Android Settings &rarr; Apps &rarr; Google Play Store &rarr; Storage &rarr; Clear cache</strong>, then open the Play Store once.</li>
+            <li>Verify you are signed into the same Google account used to make the purchase.</li>
+            <li>Restart your device or reinstall the app, then open Google Play Store once.</li>
+            <li>Confirm you have an active internet connection and (if available) check on another device with the same Google account.</li>
+            <li>Check that you received the purchase confirmation email from Google confirming the charge succeeded.</li>
+            <li>If none of the above resolves it, <a href="mailto:lakshman5876@gmail.com">send me an email</a> with your purchase email or Google Play order ID and I will check your purchase status.</li>
+        </ul>
     </section>
 
     <section class="faq-card" id="tech-notes">
         <div class="faq-card-header">
-            <h2>Tech Notes</h2>
+            <h2>Signal Reference &amp; Tech Notes</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
 

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Storage Space — FAQs</title>
-    <meta name="description" content="Frequently asked questions, Junk Cleaner and duplicate finder guide, cleanup tips, permissions, storage speed testing, purchase troubleshooting, and widget help for Storage Space on Android.">
+    <meta name="description" content="Frequently asked questions and guides for Storage Space on Android: Junk Cleaner, exact duplicates, similar and blurry photos, Filetree, App Manager, speed tests, widgets, permissions, and purchases.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0f172a">
     <link rel="stylesheet" href="../assets/css/style.css">
@@ -18,7 +18,7 @@
     <div class="header-inner">
         <img src="../assets/pt.png" alt="Storage Space app icon">
         <h1 class="project-name">Storage Space FAQs</h1>
-        <p class="project-tagline">Junk Cleaner, duplicates, cleanup tips, permissions, speed tests &amp; troubleshooting</p>
+        <p class="project-tagline">Junk, duplicate &amp; photo cleaner, storage tools, speed tests, widgets &amp; troubleshooting</p>
         <nav class="header-nav" aria-label="Main navigation">
             <a href="../index.html" class="btn">Home</a>
             <a href="pt-privacy-policy.html" class="btn">Privacy Policy</a>
@@ -32,82 +32,139 @@
     <nav class="faq-toc" aria-label="FAQ sections">
         <p class="faq-toc-title">On this page</p>
         <ul>
-            <li><a href="#what-it-does">What does this app do?</a></li>
-            <li><a href="#junk-cleaner">Junk Cleaner &amp; Duplicates</a></li>
-            <li><a href="#tips">Storage tips</a></li>
+            <li><a href="#overview">Features overview</a></li>
+            <li><a href="#junk-cleaner">Junk Cleaner &amp; Protected Folders</a></li>
+            <li><a href="#duplicates-photos">Duplicates, Similar &amp; Blurry Photos</a></li>
+            <li><a href="#storage-tools">Analyzer, Filetree &amp; Apps</a></li>
             <li><a href="#speed-test">Storage speed test</a></li>
-            <li><a href="#permissions">Android permissions</a></li>
+            <li><a href="#widgets">Home-screen widgets</a></li>
+            <li><a href="#permissions">Permissions &amp; privacy</a></li>
             <li><a href="#purchase-issues">Purchase issues</a></li>
-            <li><a href="#widget-issues">Widget issues</a></li>
         </ul>
     </nav>
 
-    <section class="faq-card" id="what-it-does">
+    <section class="faq-card" id="overview">
         <div class="faq-card-header">
-            <h3>What does this app do?</h3>
+            <h2>What can Storage Space do?</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
-        <p>Storage Space helps you visualize how your internal storage, SD cards, and USB OTG drives are being used—including how much space is occupied by <strong>Android OS</strong> versus your <strong>Apps &amp; Files</strong>—and puts you in full control of finding and removing unnecessary files or apps using Junk Cleaner, File Analyzer, Filetree, and App Analyzer. <strong>It never deletes your files or apps automatically.</strong></p>
+        <p>Storage Space shows exactly how your internal storage, SD cards, and USB OTG drives are used—and puts you in full control of reclaiming space safely on your device. <strong>Nothing is ever deleted automatically.</strong></p>
+        <ul>
+            <li><strong>Storage Overview:</strong> Clear ring chart separating <strong>Android OS</strong>, <strong>Apps &amp; Files</strong>, and free space across Internal storage, SD cards, and USB drives, plus quick shortcuts to Junk Cleaner and Android's built-in cache cleaner (Android 11+).</li>
+            <li><strong>Junk, Duplicate &amp; Photo Cleaner:</strong> Finds low-risk junk, SHA-256 verified exact duplicates, similar and blurry photos, messaging bloat, large or aged files, and Top 10 cached apps—while skipping your Protected Folders.</li>
+            <li><strong>File Analyzer &amp; File Explorer (Filetree):</strong> Break down storage by file type with custom extension filters, inspect real folder sizes with TreeSize, and manage files across local, cloud, and USB/OTG drives.</li>
+            <li><strong>App Manager:</strong> Inspect User and System apps with separate App, Data, and Cache sizes, uninstall directly, or jump to system settings to clear cache and data.</li>
+            <li><strong>Storage Speed Test &amp; Widgets:</strong> Run unbuffered sequential write/read benchmarks (Android 11+) and monitor free space or reclaimable junk from customizable home-screen widgets (Premium).</li>
+        </ul>
     </section>
 
     <section class="faq-card" id="junk-cleaner">
         <div class="faq-card-header">
-            <h3>Junk Cleaner &amp; Duplicate Finder</h3>
+            <h2>Junk Cleaner &amp; Protected Folders</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
-        <p>Open <strong>Junk</strong> from the Home screen (or <strong>Storage Tools &rarr; Junk Cleaner</strong> in the drawer) to scan internal storage, SD cards, or USB volumes for exact duplicate files, low-risk leftovers, and quick-filter cleanup candidates.</p>
+        <p>Open <strong>Junk</strong> from the Home screen (or <strong>Storage Tools &rarr; Junk Cleaner</strong> in the drawer) to scan internal storage, SD cards, or USB drives. Candidates are separated into low-risk <strong>Safe</strong> clutter and personal <strong>Review</strong> categories.</p>
         <ul>
-            <li><strong>Exact Duplicates (SHA-256 verified):</strong> Duplicates are matched in three stages—exact file size, partial head/tail hash, and full SHA-256 content hash—so files are never grouped by name alone. Use <strong>Keep newest</strong>, <strong>Keep oldest</strong>, or <strong>Keep original</strong> (which prefers camera and media folders over Downloads or messaging folders) to safely retain one copy. If you manually select every copy in a group, the app displays a warning.</li>
-            <li><strong>Safe Junk (low-risk leftovers):</strong> Groups temporary files (<code>.tmp</code>, <code>.bak</code>, <code>.old</code>), logs (<code>.log</code>, <code>.dmp</code>), partial downloads (<code>.part</code>, <code>.crdownload</code>), desktop metadata (<code>Thumbs.db</code>, <code>.DS_Store</code>), 0-byte empty files (excluding <code>.nomedia</code> and placeholder markers), recreated image/video thumbnail caches, already-installed or corrupt APK installers, orphaned folders under <code>Android/media</code> from uninstalled apps, and empty directory trees (excluding standard Android root folders). App-private <code>Android/data</code> and <code>Android/obb</code> folders are skipped for safety.</li>
-            <li><strong>Review &amp; Quick Filters:</strong> Highlights <strong>Messaging Bloat</strong> (older WhatsApp database backups while keeping the newest, WhatsApp <code>Sent</code> copies, and Telegram caches older than 30 days), <strong>Extracted Archives</strong> that already have an extracted folder beside them, <strong>Large Files</strong> (configurable from <code>&ge; 50 MB</code> to <code>&ge; 500 MB</code>), <strong>Old Downloads</strong>, and <strong>Old Screenshots</strong> (configurable from <code>&gt; 30d</code> to <code>&gt; 1y</code>). Review personal items carefully before deleting.</li>
-            <li><strong>Protected Folders:</strong> On first use—or anytime via the <strong>shield icon</strong> in the top bar—you can choose folders that Junk Cleaner will never visit, scan, or suggest for deletion (including all subfolders).</li>
+            <li><strong>Safe Junk (one-tap cleanup):</strong> Use <strong>Clean Safe Junk</strong> to clear low-risk leftovers without touching duplicates, photos, or review items—including temp files (<code>.tmp</code>, <code>.bak</code>, <code>.old</code>), logs (<code>.log</code>, <code>.dmp</code>), partial downloads (<code>.part</code>, <code>.crdownload</code>), desktop metadata (<code>Thumbs.db</code>, <code>.DS_Store</code>), 0-byte files (excluding <code>.nomedia</code> and marker files), recreated thumbnail caches, already-installed or corrupt APK installers, orphaned folders under <code>Android/media</code> from uninstalled apps, and empty directory trees (excluding standard Android folders). App-private <code>Android/data</code> and <code>Android/obb</code> directories are skipped for safety.</li>
+            <li><strong>Smart Review &amp; Quick Filters:</strong> Inspect <strong>Messaging Bloat</strong> (older WhatsApp backups while keeping the newest, WhatsApp <code>Sent</code> copies, and Telegram caches older than 30 days), <strong>Extracted Archives</strong> that already have an extracted folder beside them, <strong>Large Files</strong> (<code>&ge; 50 MB</code> to <code>&ge; 500 MB</code>), <strong>Old Downloads</strong>, and <strong>Old Screenshots</strong> (<code>&gt; 30d</code> to <code>&gt; 1y</code>).</li>
+            <li><strong>Top 10 App Cache:</strong> Lists the biggest app caches on your device. Because Android restricts clearing other apps' caches automatically, tapping an app opens Android's App Info screen so you can clear its cache directly.</li>
+            <li><strong>Protected Folders:</strong> On first use—or anytime via the <strong>shield icon</strong> in the top bar—choose personal folders (including all subfolders) that Junk Cleaner and the daily Junk Widget scan will never visit or suggest for deletion.</li>
         </ul>
         <div class="callout callout--warn">
-            <strong>Permanent deletion:</strong> Before anything is removed, the app shows a confirmation summary with exact file/folder counts and total size. Deleted files cannot be undone.
+            <strong>Permanent deletion:</strong> Before deleting anything, the app shows a confirmation summary with exact file/folder counts and total size. Deleted files cannot be undone.
         </div>
     </section>
 
-    <section class="faq-card" id="tips">
+    <section class="faq-card" id="duplicates-photos">
         <div class="faq-card-header">
-            <h3>Storage Cleanup Tips</h3>
+            <h2>Exact Duplicates, Similar &amp; Blurry Photos</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
         <ul>
-            <li><strong>Junk Cleaner &amp; Duplicates:</strong> Start with <a href="#junk-cleaner">Junk Cleaner</a> to find exact duplicate copies, low-risk leftovers, large files, and aged downloads or screenshots—and protect any important folders with the shield icon first.</li>
-            <li><strong>File Analyzer:</strong> Quickly locate large images, videos, audio files, documents (including ZIP archives), other files, or custom file extensions across your storage. You can customize the extension list for each category.</li>
-            <li><strong>Filetree (File Manager + TreeSize):</strong> Tap the TreeSize button to calculate real folder sizes at a glance, spot which folders have grown unexpectedly large, and transfer files to/from Cloud or USB storage. Be cautious inside <code>DCIM</code> (your camera roll) and avoid manually modifying <code>Android/data</code> or <code>Android/obb</code>—they store active app data.</li>
-            <li><strong>App Analyzer:</strong> See how much total space (APK, data, and cache) each app actually occupies so you can decide whether to clear its data or uninstall it. System apps cannot be uninstalled, though many can be disabled to reclaim user space.</li>
-            <li><strong>Clean Cache (Android 11+):</strong> Clearing app caches via the <strong>Clean Cache</strong> option opens Android's system cache cleaner to quickly free temporary space, though apps will rebuild their cache over time. For lasting space savings, remove large unused files or uninstall unused apps.</li>
+            <li><strong>Exact Duplicates (SHA-256 verified):</strong> Files are matched in three stages—exact byte size, partial head/tail hash, and full SHA-256 content hash—never by filename alone. Use <strong>Keep newest</strong>, <strong>Keep oldest</strong>, or <strong>Keep original</strong> (preferring camera and media folders over Downloads or messaging folders) to safely retain one copy. If every copy in a group is manually checked, the app displays a warning.</li>
+            <li><strong>Similar Photos:</strong> Groups burst shots, near-identical frames, and recompressed copies using on-device perceptual hashing. Use one-tap <strong>Keep best</strong> to retain the sharpest, highest-resolution shot, or <strong>Keep newest</strong>.</li>
+            <li><strong>Blurry Photos:</strong> Flags out-of-focus, motion-blurred, and accidental pocket shots using local sharpness scoring so you can review and clean them quickly.</li>
+            <li><strong>Full-Screen Previews:</strong> Tap any photo, video, or duplicate entry to inspect it in full-screen preview before deciding what to keep or delete.</li>
+        </ul>
+        <div class="callout">
+            <strong>100% on-device analysis:</strong> Duplicate hashing and photo similarity/blur scoring run entirely locally on your phone or tablet—your photos and files are never uploaded anywhere.
+        </div>
+    </section>
+
+    <section class="faq-card" id="storage-tools">
+        <div class="faq-card-header">
+            <h2>Storage Analyzer, Filetree &amp; App Manager</h2>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <ul>
+            <li><strong>File Analyzer:</strong> Break down storage across Images, Videos, Audio, Docs (including ZIP archives), Custom, and Other categories. You can customize the file extension filters for each category.</li>
+            <li><strong>File Explorer (Filetree + TreeSize):</strong> Tap the TreeSize button to calculate real folder sizes at a glance, spot unexpectedly large directories, and open, share, copy, move, rename, create folders, or transfer files across Cloud and USB/OTG drives. Be cautious inside <code>DCIM</code> (your camera roll) and avoid manually modifying <code>Android/data</code> or <code>Android/obb</code>.</li>
+            <li><strong>App Manager:</strong> Inspect total storage (APK, data, and cache) for User and System apps so you can clear data or uninstall space hogs. System apps cannot be uninstalled, though many can be disabled to reclaim space.</li>
+            <li><strong>Clean Cache (Android 11+):</strong> Opens Android's built-in system cache cleaner to quickly free temporary app caches. Apps rebuild caches over time, so for lasting space savings, remove large unused files, clean duplicates/photos, or uninstall unused apps.</li>
         </ul>
     </section>
 
     <section class="faq-card" id="speed-test">
         <div class="faq-card-header">
-            <h3>Storage Speed Benchmark</h3>
+            <h2>Storage Speed Test</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
-        <p>Available on <strong>Android 11+</strong>, the <strong>Storage Speed</strong> tool measures unbuffered sequential write and read speeds on your internal storage, SD card, or USB drive. Because it bypasses OS memory caching, it gives a realistic estimate of how fast large files will copy or transfer.</p>
+        <p>Available on <strong>Android 11+</strong>, the <strong>Storage Speed</strong> tool measures unbuffered sequential write and read speeds (MB/s) on internal storage, SD cards, and USB drives. Because it bypasses OS memory caching, it reflects realistic large-file copy and transfer speeds.</p>
         <p>The tested volume needs at least <strong>1.1 GB of free space</strong> to run the benchmark. Temporary benchmark files are cleaned up automatically once the test finishes or is stopped.</p>
+    </section>
+
+    <section class="faq-card" id="widgets">
+        <div class="faq-card-header">
+            <h2>Home-Screen Widgets (Premium)</h2>
+            <a href="#top" class="back-to-top">&uarr; Top</a>
+        </div>
+        <p>All three home-screen widgets support <strong>Light</strong>, <strong>Dark</strong>, and <strong>Transparent</strong> themes and <strong>Small</strong>, <strong>Medium</strong>, or <strong>Large</strong> sizes (configurable from the <strong>Premium</strong> screen).</p>
+        <div class="spec-grid">
+            <div class="spec-chip">
+                <span class="spec-chip-label">Bar Widget</span>
+                <span class="spec-chip-value">Internal &amp; SD free space with usage bars</span>
+            </div>
+            <div class="spec-chip">
+                <span class="spec-chip-label">Circular Widget</span>
+                <span class="spec-chip-value">Compact ring gauge for Internal or SD</span>
+            </div>
+            <div class="spec-chip">
+                <span class="spec-chip-label">Junk Widget (2&times;2)</span>
+                <span class="spec-chip-value">Daily reclaimable junk total &amp; 1-tap cleaner</span>
+            </div>
+        </div>
+        <ul>
+            <li><strong>Bar &amp; Circular Widgets:</strong> Single-tap to refresh storage stats immediately; double-tap to open the app and customize theme, size, or SD card display.</li>
+            <li><strong>Junk Widget:</strong> Displays total reclaimable junk (clutter, exact duplicates, similar/blurry photos, and app cache) while respecting your Protected Folders. To stay battery-friendly, it runs a background scan once daily while charging (and battery is not low). Tap it anytime to open Junk Cleaner directly.</li>
+            <li><strong>Premium unlock:</strong> Tapping or adding a widget without Premium opens the Premium screen.</li>
+        </ul>
+        <h3>Widget Troubleshooting</h3>
+        <ul>
+            <li><strong>Junk Widget shows <code>--</code>:</strong> Confirm Storage / All Files Access is granted, then wait for the initial scan to finish or open Junk Cleaner once.</li>
+            <li><strong>Widgets freezing or not updating:</strong> Tap the widget to refresh, open and exit the app, or restart your device. Battery savers, memory optimizers, or task killers can block background updates—exclude Storage Space if needed.</li>
+            <li><strong>Install location &amp; launcher:</strong> Keep the app installed on internal storage (widgets do not run reliably from an SD card). Standard launcher grids (such as 4&times;4 or 5&times;5) work best; try resizing the widget or reinstalling if it stays unresponsive.</li>
+        </ul>
     </section>
 
     <section class="faq-card" id="permissions">
         <div class="faq-card-header">
-            <h3>Android Permissions</h3>
+            <h2>Android Permissions &amp; Privacy</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
+        <p>All file scans, folder stats, duplicate hashes, and photo analysis stay strictly on your device, and no account is required.</p>
         <ul>
-            <li><strong>Storage / All Files Access:</strong> Required to scan folder sizes, analyze files by type, run Junk Cleaner and duplicate detection, and let you copy, move, rename, or delete files. All file metadata and hashes stay strictly on your device.</li>
-            <li><strong>Query Installed Apps:</strong> Used strictly on your device to list installed apps in App Analyzer and, in Junk Cleaner, to check whether saved APK installers are already installed and identify leftover <code>Android/media</code> folders from uninstalled apps.</li>
-            <li><strong>App Usage Access:</strong> Required by Android to calculate the full storage size (app + data + cache) used by each installed app in App Analyzer. Without it, Android only exposes the base APK size.</li>
+            <li><strong>Storage / All Files Access:</strong> Required to analyze folder and file sizes, scan junk, duplicates, and photos (including the optional daily Junk Widget refresh), and copy, move, rename, or delete files.</li>
+            <li><strong>Query Installed Apps:</strong> Used strictly on-device to list apps in App Manager, detect already-installed APKs and orphaned <code>Android/media</code> folders in Junk Cleaner, and display top cached apps.</li>
+            <li><strong>App Usage Access:</strong> Required by Android to calculate full app storage (App + Data + Cache) in App Manager and identify top cached apps in Junk Cleaner. Without it, Android only reports base APK size.</li>
         </ul>
     </section>
 
     <section class="faq-card" id="purchase-issues">
         <div class="faq-card-header">
-            <h3>Purchase Issues</h3>
+            <h2>Purchase Issues</h2>
             <a href="#top" class="back-to-top">&uarr; Top</a>
         </div>
-        <p>The most common issue occurs when a purchase is charged/completed, but premium features are not immediately unlocked. The app relies on the Google Play Store app to sync purchases, which can sometimes be delayed.</p>
+        <p>The most common issue occurs when a purchase is completed, but premium features are not immediately unlocked. The app relies on the Google Play Store app to sync purchases, which can sometimes be delayed.</p>
         <div class="callout">
             <strong>You don't have to purchase again</strong> if this happens.
         </div>
@@ -123,21 +180,6 @@
             <li>Confirm you have an active internet connection and (if available) test on another device.</li>
             <li>Check that you received the purchase confirmation email from Google confirming the charge went through.</li>
             <li>If none of the above works, <a href="mailto:lakshman5876@gmail.com">send me an email</a> with your purchase email or Google Play order ID and I will verify your purchase status.</li>
-        </ul>
-    </section>
-
-    <section class="faq-card" id="widget-issues">
-        <div class="faq-card-header">
-            <h3>General Widget Issues</h3>
-            <a href="#top" class="back-to-top">&uarr; Top</a>
-        </div>
-        <ul>
-            <li><strong>Using widgets:</strong> Home-screen widgets are a <strong>Premium</strong> feature (tapping a widget without Premium opens the Premium screen). Once unlocked, single-tap a widget to refresh storage stats immediately; double-tap a widget to open the app and widget options (Dark, Light, or Transparent theme and Bar/Circular sizing).</li>
-            <li><strong>Widgets freezing:</strong> Tap the widget to refresh, open and exit the app, or restart your device.</li>
-            <li>If the app has been moved to an SD card, move it back to internal storage. Widgets will not work reliably when installed on an SD card.</li>
-            <li>Battery savers, memory optimizers, or task killers may block widget updates—try temporarily disabling them or excluding Storage Space.</li>
-            <li>Try adjusting your launcher grid (default layouts like 4&times;4 or 5&times;5 work best) or test with a different launcher.</li>
-            <li>Try reinstalling the app if the widget remains unresponsive.</li>
         </ul>
     </section>
 
